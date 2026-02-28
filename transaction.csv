@@ -1,0 +1,1001 @@
+transaction_id,transaction_date,customer_id,product_id,quantity,unit_price,total_price,payment_method,shipping_address,status
+1,10/28/2022,1,1,23,997.73,634.84,credit card,852 Loomis Center,processing
+2,9/14/2022,2,2,75,530.38,391.66,credit card,98 Brown Street,processing
+3,1/30/2022,3,3,23,913.84,7500.4,credit card,706 Burrows Pass,processing
+4,7/16/2022,4,4,17,326.72,3055.66,debit card,9029 Laurel Hill,delivered
+5,1/1/2022,5,5,93,198.77,7484.45,debit card,5499 Crescent Oaks Pass,pending
+6,5/18/2022,6,6,41,268.63,2821.58,cash,9625 Dakota Street,delivered
+7,10/21/2022,7,7,18,960.14,6307.37,cash,9102 Sundown Junction,shipped
+8,4/10/2022,8,8,62,412.08,685.77,debit card,293 Forest Run Park,shipped
+9,4/14/2022,9,9,70,912.23,2666.58,cash,0147 Killdeer Pass,delivered
+10,9/18/2022,10,10,65,361.57,711.34,debit card,4 Pleasure Place,processing
+11,8/8/2022,11,11,41,519.71,2449.8,credit card,0431 Westend Point,delivered
+12,1/9/2022,12,12,41,77.15,2442.55,credit card,551 Mayfield Junction,pending
+13,6/4/2022,13,13,2,726.41,6315.99,credit card,2 Upham Pass,delivered
+14,11/14/2022,14,14,61,960.11,711.98,debit card,1231 Michigan Avenue,processing
+15,5/13/2022,15,15,60,97.71,49.55,debit card,8 South Place,processing
+16,11/22/2022,16,16,39,308.69,2926.52,cash,64377 Westridge Pass,processing
+17,10/29/2022,17,17,79,639.95,2255.42,PayPal,9 Rutledge Parkway,delivered
+18,2/6/2022,18,18,86,733.73,8305.82,PayPal,94 Dennis Parkway,delivered
+19,7/12/2022,19,19,31,35.36,2671.4,credit card,3320 Northview Crossing,pending
+20,4/8/2022,20,20,93,63.99,4815.91,credit card,2 West Point,shipped
+21,5/25/2022,21,21,83,502.74,3169.77,PayPal,0 Hoard Park,shipped
+22,9/13/2022,22,22,71,518.86,7751.33,credit card,6 Trailsway Plaza,processing
+23,7/5/2022,23,23,82,520.42,9985.27,credit card,616 Randy Avenue,processing
+24,11/21/2022,24,24,35,578.62,7031.11,cash,3381 Graedel Crossing,pending
+25,4/17/2022,25,25,46,351.04,75.4,credit card,1 Forster Drive,shipped
+26,11/9/2022,26,26,26,567.66,1858.53,PayPal,07 6th Circle,delivered
+27,2/23/2022,27,27,70,643.16,3822.85,debit card,862 Delaware Alley,pending
+28,11/30/2022,28,28,18,515.87,320.44,cash,3565 Magdeline Terrace,shipped
+29,4/29/2022,29,29,31,253.14,2246.46,credit card,23 Springview Center,delivered
+30,2/8/2022,30,30,70,932.93,1465.12,cash,046 Rieder Drive,pending
+31,8/9/2022,31,31,82,864.86,1142.59,credit card,78 Reindahl Street,shipped
+32,1/9/2022,32,32,22,359.41,8572.98,cash,94 Autumn Leaf Way,delivered
+33,10/2/2022,33,33,64,505.64,8558.25,debit card,2245 Packers Park,delivered
+34,10/4/2022,34,34,31,369.56,6225.83,debit card,79 Rigney Alley,processing
+35,4/7/2022,35,35,16,22.64,9904.55,debit card,70886 Bunker Hill Park,shipped
+36,3/18/2022,36,36,84,946.81,6913.75,credit card,065 Eagle Crest Street,shipped
+37,3/14/2022,37,37,35,959.13,8437.55,cash,24243 Graedel Hill,delivered
+38,8/21/2022,38,38,6,772.73,366.08,cash,074 Pond Junction,pending
+39,5/28/2022,39,39,73,26.9,4876.17,debit card,592 Division Way,delivered
+40,7/25/2022,40,40,49,102.36,3327.31,PayPal,45994 Loomis Place,pending
+41,11/24/2022,41,41,15,400.41,3737.7,cash,4801 Little Fleur Drive,processing
+42,10/24/2022,42,42,78,540.27,642.15,debit card,787 David Drive,shipped
+43,7/26/2022,43,43,80,305.65,6335.6,cash,6 Daystar Point,shipped
+44,2/21/2022,44,44,25,571.82,2969.07,credit card,1 Crownhardt Drive,delivered
+45,4/5/2022,45,45,59,261.5,6523.03,credit card,9 Vermont Street,delivered
+46,12/16/2022,46,46,92,552.43,9021.49,PayPal,38873 Paget Trail,processing
+47,2/1/2022,47,47,82,357.79,193.91,PayPal,7055 Hudson Junction,shipped
+48,2/9/2022,48,48,27,502.99,1896.63,credit card,7 Morning Pass,pending
+49,3/14/2022,49,49,70,264.54,8407.44,cash,5014 Forest Dale Hill,processing
+50,3/14/2022,50,50,42,608.23,8543.59,credit card,3316 Blue Bill Park Pass,pending
+51,1/10/2022,51,51,93,484.39,1529.01,credit card,58 Glacier Hill Terrace,processing
+52,10/17/2022,52,52,70,496.29,2842.33,cash,5 Cordelia Court,delivered
+53,7/26/2022,53,53,44,35.17,3525.16,cash,367 Porter Junction,pending
+54,1/4/2022,54,54,64,912.12,3115.49,cash,3 Thackeray Park,pending
+55,9/17/2022,55,55,67,208.91,4797.12,PayPal,169 Fallview Park,shipped
+56,8/12/2022,56,56,57,968.26,6455.33,debit card,7294 Spenser Place,processing
+57,1/22/2022,57,57,11,119.89,1087.67,cash,677 Colorado Parkway,delivered
+58,4/19/2022,58,58,11,405.49,278.08,credit card,72222 Cardinal Court,processing
+59,10/12/2022,59,59,17,411.29,6252.83,PayPal,7070 Kensington Circle,shipped
+60,11/29/2022,60,60,74,862.19,3115.74,PayPal,49 Bellgrove Crossing,pending
+61,4/1/2022,61,61,17,483.86,6628.67,debit card,1075 Rockefeller Center,pending
+62,8/15/2022,62,62,87,985.69,60.24,credit card,6 Florence Center,delivered
+63,2/17/2022,63,63,7,170.84,2910.92,cash,758 Declaration Road,pending
+64,3/12/2022,64,64,12,470.05,2478.28,debit card,49 Pond Street,delivered
+65,10/9/2022,65,65,1,435.34,619.03,cash,629 Mayfield Junction,processing
+66,2/3/2022,66,66,97,431.43,4833.97,cash,8 Ridgeview Center,pending
+67,8/21/2022,67,67,52,490.34,612.39,cash,30 Bunting Court,processing
+68,7/19/2022,68,68,35,238.57,2095.1,cash,26 Sutherland Junction,pending
+69,4/1/2022,69,69,43,494.15,4001.61,credit card,6479 Eagan Center,pending
+70,9/1/2022,70,70,10,232.39,2387.37,cash,12 Stone Corner Road,delivered
+71,5/25/2022,71,71,57,511.35,8164.66,credit card,8765 Marquette Lane,delivered
+72,3/14/2022,72,72,67,239.47,7795.5,cash,51652 Macpherson Trail,shipped
+73,8/2/2022,73,73,10,735.8,3264.0,credit card,99 Straubel Center,pending
+74,12/8/2022,74,74,50,667.07,2670.3,debit card,65 Blue Bill Park Avenue,processing
+75,10/19/2022,75,75,65,342.88,6840.53,credit card,753 Shopko Drive,processing
+76,5/1/2022,76,76,18,100.35,1505.31,PayPal,4221 Florence Trail,delivered
+77,10/15/2022,77,77,36,763.77,5380.4,PayPal,8 Coleman Hill,processing
+78,2/20/2022,78,78,71,396.85,3112.71,cash,224 Old Shore Street,delivered
+79,6/19/2022,79,79,17,69.84,7656.87,PayPal,41 Fairview Trail,delivered
+80,8/19/2022,80,80,35,171.86,2710.83,cash,795 Talmadge Junction,delivered
+81,11/13/2022,81,81,11,1000.0,3663.53,cash,1227 Farragut Lane,processing
+82,8/24/2022,82,82,6,474.07,538.96,debit card,1873 Brown Street,processing
+83,4/8/2022,83,83,94,836.46,1990.84,debit card,8836 Harbort Drive,processing
+84,1/12/2022,84,84,22,533.62,9027.45,credit card,38 Dakota Circle,processing
+85,1/30/2022,85,85,1,98.18,2546.93,debit card,26 Kennedy Park,processing
+86,10/12/2022,86,86,82,908.85,9261.5,PayPal,9 Monument Center,delivered
+87,9/6/2022,87,87,19,879.47,410.13,PayPal,587 Glendale Avenue,processing
+88,5/13/2022,88,88,72,812.09,7760.81,cash,3 Brickson Park Way,shipped
+89,10/24/2022,89,89,96,393.67,5058.54,debit card,7222 Lighthouse Bay Avenue,pending
+90,10/30/2022,90,90,10,734.34,7868.96,credit card,5 Bartelt Court,pending
+91,1/13/2022,91,91,96,876.01,4005.39,PayPal,8 Washington Place,pending
+92,3/19/2022,92,92,26,939.25,9846.06,credit card,2336 Blackbird Circle,processing
+93,1/7/2022,93,93,39,872.43,3074.6,PayPal,03 International Hill,pending
+94,10/30/2022,94,94,22,968.38,428.38,debit card,327 Pine View Lane,delivered
+95,5/7/2022,95,95,60,116.24,6583.48,cash,52987 Daystar Parkway,delivered
+96,3/12/2022,96,96,71,347.77,5046.19,credit card,30 Summer Ridge Trail,processing
+97,9/26/2022,97,97,61,7.43,9648.55,credit card,57 Jackson Junction,delivered
+98,1/28/2022,98,98,28,113.22,431.5,credit card,91 8th Hill,processing
+99,3/20/2022,99,99,50,304.88,851.08,cash,98 Hoffman Avenue,shipped
+100,9/28/2022,100,100,87,210.46,224.14,credit card,2 Merchant Parkway,delivered
+101,12/8/2022,101,101,22,787.76,6917.04,debit card,22 Independence Street,delivered
+102,5/6/2022,102,102,9,48.83,4215.43,credit card,7707 Commercial Place,shipped
+103,6/28/2022,103,103,79,716.01,454.28,credit card,97 Forest Alley,delivered
+104,5/15/2022,104,104,22,460.08,5859.01,PayPal,9510 Lakewood Crossing,delivered
+105,11/24/2022,105,105,21,24.75,9311.24,PayPal,273 Schiller Avenue,processing
+106,5/15/2022,106,106,93,402.85,6080.13,debit card,04 Clyde Gallagher Crossing,delivered
+107,4/22/2022,107,107,75,433.41,3355.19,PayPal,4 Talmadge Avenue,shipped
+108,11/5/2022,108,108,70,671.9,2007.18,cash,6 Starling Center,pending
+109,6/9/2022,109,109,17,413.2,9390.75,PayPal,5 Kropf Road,shipped
+110,3/21/2022,110,110,17,37.72,2220.01,PayPal,1 Esch Circle,shipped
+111,6/14/2022,111,111,89,852.43,7396.58,cash,6 Reinke Place,shipped
+112,8/4/2022,112,112,34,173.07,530.54,credit card,42 Algoma Avenue,shipped
+113,11/4/2022,113,113,68,782.97,423.16,PayPal,54587 Golf View Pass,shipped
+114,8/18/2022,114,114,64,189.84,4225.31,cash,07 Lindbergh Court,delivered
+115,5/7/2022,115,115,76,86.47,3935.63,cash,7 Pleasure Way,pending
+116,9/16/2022,116,116,55,982.02,7879.9,credit card,11 Vera Circle,pending
+117,5/16/2022,117,117,45,514.55,6156.5,cash,679 Hallows Drive,processing
+118,3/31/2022,118,118,27,335.96,7460.15,credit card,1788 Burning Wood Plaza,shipped
+119,8/9/2022,119,119,24,861.42,1073.41,debit card,192 Jackson Road,delivered
+120,5/22/2022,120,120,9,89.39,6998.42,PayPal,00010 Glacier Hill Street,delivered
+121,4/19/2022,121,121,74,730.08,4277.96,cash,7964 La Follette Park,delivered
+122,5/16/2022,122,122,83,783.47,4362.73,credit card,1735 Mccormick Street,delivered
+123,2/25/2022,123,123,94,707.26,1659.03,PayPal,6813 Pine View Parkway,shipped
+124,9/10/2022,124,124,14,336.23,2842.53,debit card,797 Meadow Valley Junction,shipped
+125,2/12/2022,125,125,2,617.18,4547.24,debit card,2 Cascade Trail,shipped
+126,11/12/2022,126,126,16,756.2,9463.75,debit card,98951 Briar Crest Point,pending
+127,6/29/2022,127,127,28,234.11,3327.97,debit card,26 Rigney Parkway,processing
+128,8/21/2022,128,128,99,86.21,3354.57,credit card,29040 Barby Avenue,shipped
+129,1/7/2022,129,129,50,253.44,3984.24,cash,7 Forest Dale Plaza,processing
+130,12/1/2022,130,130,46,416.4,8244.03,PayPal,449 Blackbird Lane,delivered
+131,1/8/2022,131,131,48,284.49,7839.66,PayPal,83 Hoepker Circle,shipped
+132,8/17/2022,132,132,10,951.25,6484.42,PayPal,603 Nevada Terrace,shipped
+133,12/15/2022,133,133,78,187.54,8233.78,PayPal,8 Brickson Park Alley,pending
+134,5/14/2022,134,134,26,492.74,7924.67,debit card,29661 Dakota Hill,delivered
+135,9/22/2022,135,135,53,429.17,7982.99,credit card,5862 Fairfield Crossing,processing
+136,10/22/2022,136,136,22,923.81,6480.98,cash,31 Hovde Court,delivered
+137,8/20/2022,137,137,38,834.37,60.0,debit card,21646 Bunker Hill Center,delivered
+138,5/15/2022,138,138,93,920.25,4090.73,cash,31 Anhalt Center,shipped
+139,8/29/2022,139,139,58,77.28,4972.13,PayPal,0 Nova Center,delivered
+140,2/27/2022,140,140,3,75.31,1456.72,credit card,6853 Pearson Terrace,delivered
+141,12/26/2022,141,141,53,118.7,1124.31,debit card,6195 Mifflin Plaza,shipped
+142,6/24/2022,142,142,74,348.23,2739.86,PayPal,53 Fairview Terrace,processing
+143,11/1/2022,143,143,95,378.69,6624.4,credit card,4185 Vahlen Place,shipped
+144,7/18/2022,144,144,59,37.9,5272.41,PayPal,0583 Hanson Court,shipped
+145,9/19/2022,145,145,18,18.3,902.41,debit card,014 Laurel Circle,processing
+146,7/9/2022,146,146,100,88.21,1895.54,PayPal,06299 Superior Road,processing
+147,3/10/2022,147,147,16,70.52,7187.58,PayPal,50 Crownhardt Court,processing
+148,2/19/2022,148,148,79,196.64,9982.39,PayPal,0 Pond Place,delivered
+149,8/1/2022,149,149,9,449.26,6957.49,PayPal,70 Kropf Way,delivered
+150,1/25/2022,150,150,34,972.02,7915.25,credit card,1 Heath Terrace,processing
+151,8/6/2022,151,151,20,454.95,8635.79,debit card,980 Hoffman Parkway,processing
+152,11/14/2022,152,152,67,553.93,8441.77,debit card,78698 Ludington Drive,shipped
+153,11/7/2022,153,153,100,234.65,55.17,PayPal,7 Dahle Avenue,delivered
+154,6/1/2022,154,154,43,267.73,2925.53,PayPal,49035 Helena Terrace,processing
+155,5/17/2022,155,155,31,813.77,591.41,credit card,177 Anderson Lane,processing
+156,3/10/2022,156,156,66,710.38,5271.32,PayPal,445 Darwin Court,pending
+157,4/15/2022,157,157,40,895.35,6978.54,credit card,37418 Amoth Way,delivered
+158,4/15/2022,158,158,52,812.25,6882.5,credit card,623 Shelley Center,pending
+159,10/9/2022,159,159,19,723.75,5294.49,cash,0008 Stephen Road,pending
+160,10/29/2022,160,160,50,871.37,5470.25,PayPal,78 Hagan Junction,processing
+161,8/28/2022,161,161,100,49.01,8601.34,credit card,00366 Chinook Junction,shipped
+162,5/11/2022,162,162,86,184.71,6732.6,debit card,820 Tony Avenue,processing
+163,5/25/2022,163,163,38,347.26,4609.92,PayPal,09558 Toban Center,shipped
+164,6/20/2022,164,164,100,370.6,4760.4,debit card,4557 Chinook Avenue,pending
+165,8/4/2022,165,165,61,286.6,7047.79,PayPal,8 Alpine Crossing,delivered
+166,7/28/2022,166,166,81,571.05,9913.75,debit card,2854 Service Court,delivered
+167,4/23/2022,167,167,97,834.05,6732.48,cash,85357 Wayridge Junction,pending
+168,10/29/2022,168,168,67,323.3,6608.68,cash,2084 Cottonwood Road,delivered
+169,12/3/2022,169,169,23,207.99,9203.26,credit card,94 Carioca Junction,processing
+170,11/4/2022,170,170,26,3.96,7683.46,credit card,269 Becker Road,delivered
+171,11/24/2022,171,171,54,292.35,7464.36,PayPal,60432 Ridgeway Alley,delivered
+172,8/25/2022,172,172,99,316.93,8265.86,debit card,2 Golf Course Avenue,shipped
+173,9/2/2022,173,173,87,37.7,9652.32,debit card,23 Golf View Parkway,shipped
+174,10/13/2022,174,174,35,238.98,2563.62,cash,69 Sugar Road,pending
+175,7/5/2022,175,175,55,713.14,7659.85,debit card,9403 Lake View Street,shipped
+176,9/12/2022,176,176,98,383.72,7893.43,cash,478 Everett Hill,processing
+177,12/30/2022,177,177,53,232.21,1530.56,cash,7127 Division Plaza,delivered
+178,5/8/2022,178,178,1,493.8,3523.57,cash,07357 Cody Circle,pending
+179,5/2/2022,179,179,93,238.32,5575.36,PayPal,06 Vernon Circle,processing
+180,3/20/2022,180,180,87,741.6,8947.95,credit card,97495 Anthes Plaza,processing
+181,10/21/2022,181,181,67,745.19,3449.45,cash,90901 Southridge Hill,shipped
+182,5/11/2022,182,182,92,641.9,9916.06,credit card,79779 Larry Alley,processing
+183,10/8/2022,183,183,6,225.47,1082.37,debit card,5 Merrick Avenue,delivered
+184,12/2/2022,184,184,23,500.83,7658.14,credit card,14428 Hoffman Park,pending
+185,12/18/2022,185,185,65,891.83,9765.84,PayPal,33872 Karstens Center,processing
+186,1/10/2022,186,186,36,622.94,1495.28,PayPal,58257 Scofield Terrace,processing
+187,9/25/2022,187,187,12,220.78,1669.49,cash,701 Melvin Road,delivered
+188,4/19/2022,188,188,65,288.75,6383.95,PayPal,53 Comanche Pass,pending
+189,8/8/2022,189,189,73,821.18,8130.15,credit card,774 Holy Cross Lane,shipped
+190,6/20/2022,190,190,68,693.94,5652.33,cash,094 Lawn Crossing,delivered
+191,9/18/2022,191,191,59,462.43,4612.56,PayPal,15 Heath Crossing,shipped
+192,12/13/2022,192,192,68,333.23,3585.9,debit card,909 Jenifer Trail,pending
+193,10/24/2022,193,193,27,735.77,1279.68,debit card,72 Eastwood Park,delivered
+194,11/23/2022,194,194,25,63.56,7924.01,debit card,7389 Fairview Court,shipped
+195,12/17/2022,195,195,96,52.63,6353.51,cash,3 David Street,processing
+196,5/3/2022,196,196,51,324.29,7021.02,debit card,962 Norway Maple Lane,delivered
+197,2/25/2022,197,197,49,68.91,5766.63,PayPal,69 Delladonna Center,pending
+198,9/1/2022,198,198,96,641.42,2257.09,debit card,19 Basil Drive,pending
+199,1/17/2022,199,199,66,549.59,5315.24,debit card,44386 Shasta Road,processing
+200,1/22/2022,200,200,65,680.38,2612.64,cash,642 Randy Court,processing
+201,4/12/2022,201,201,72,151.09,9476.74,debit card,5862 Acker Avenue,delivered
+202,5/31/2022,202,202,66,712.78,7739.77,cash,49 Sutherland Circle,pending
+203,4/17/2022,203,203,17,952.46,7192.52,credit card,459 Golden Leaf Junction,processing
+204,7/7/2022,204,204,16,109.27,6803.82,credit card,54646 Sage Alley,pending
+205,6/22/2022,205,205,12,431.6,2104.01,PayPal,3 Bartillon Trail,shipped
+206,2/26/2022,206,206,15,952.16,1033.21,credit card,239 Melody Court,shipped
+207,4/5/2022,207,207,28,871.84,3325.52,cash,9385 Truax Drive,processing
+208,7/20/2022,208,208,3,964.01,5884.46,debit card,0824 Hanover Alley,delivered
+209,8/26/2022,209,209,19,811.27,3548.73,cash,88286 Transport Circle,delivered
+210,10/24/2022,210,210,71,544.76,2494.95,cash,54 Moland Way,processing
+211,10/20/2022,211,211,30,777.44,772.26,debit card,26 Stuart Road,pending
+212,10/7/2022,212,212,17,897.89,202.15,PayPal,36644 Graceland Way,shipped
+213,6/24/2022,213,213,100,644.55,4006.13,cash,660 Knutson Drive,shipped
+214,8/30/2022,214,214,57,526.38,5977.42,debit card,0 Larry Hill,processing
+215,9/17/2022,215,215,36,75.86,4298.04,PayPal,4 Center Park,shipped
+216,3/28/2022,216,216,30,932.34,1369.56,cash,8 Straubel Crossing,pending
+217,3/3/2022,217,217,59,316.16,6409.14,credit card,2923 Homewood Terrace,delivered
+218,7/4/2022,218,218,8,666.33,8571.73,PayPal,36 Sachtjen Crossing,pending
+219,1/24/2022,219,219,37,826.55,4305.15,cash,76 Oneill Pass,delivered
+220,7/21/2022,220,220,43,274.67,9101.1,credit card,5919 Killdeer Trail,shipped
+221,3/15/2022,221,221,4,323.03,1025.76,debit card,85 Havey Center,pending
+222,5/30/2022,222,222,11,454.77,3085.72,cash,91 Westend Junction,pending
+223,2/25/2022,223,223,47,34.25,4926.32,credit card,15 Sheridan Alley,pending
+224,6/15/2022,224,224,69,103.91,4740.15,cash,446 Macpherson Parkway,shipped
+225,10/12/2022,225,225,68,635.23,9234.31,debit card,5711 Maple Wood Hill,pending
+226,8/31/2022,226,226,24,234.58,9828.64,cash,5469 Helena Lane,shipped
+227,7/22/2022,227,227,40,12.09,7973.72,cash,48443 Dakota Junction,processing
+228,4/8/2022,228,228,6,322.19,2783.93,credit card,0931 Fieldstone Circle,shipped
+229,6/28/2022,229,229,40,485.74,7794.22,debit card,600 Ronald Regan Hill,delivered
+230,8/2/2022,230,230,83,189.07,8189.84,credit card,674 Northwestern Alley,shipped
+231,8/4/2022,231,231,70,161.48,3400.87,credit card,092 Farmco Terrace,delivered
+232,5/23/2022,232,232,35,796.12,6419.86,PayPal,861 Iowa Pass,shipped
+233,12/20/2022,233,233,2,587.16,111.53,credit card,347 Londonderry Circle,pending
+234,9/21/2022,234,234,34,667.93,438.07,PayPal,38378 Butterfield Place,processing
+235,5/24/2022,235,235,54,22.4,5802.58,PayPal,6116 Ridge Oak Street,shipped
+236,10/27/2022,236,236,1,459.18,5651.89,debit card,60 Derek Terrace,delivered
+237,3/2/2022,237,237,43,537.01,1037.92,debit card,25 Daystar Trail,shipped
+238,10/6/2022,238,238,86,154.97,4670.57,cash,60 Debra Plaza,pending
+239,8/30/2022,239,239,53,116.2,9199.4,PayPal,4 Banding Crossing,shipped
+240,6/18/2022,240,240,6,89.03,4248.16,credit card,867 Golf View Lane,processing
+241,2/25/2022,241,241,33,290.01,966.24,debit card,40775 Westend Parkway,processing
+242,1/2/2022,242,242,76,269.83,3460.52,debit card,65263 Lake View Avenue,delivered
+243,9/19/2022,243,243,69,234.28,1323.56,debit card,789 Pleasure Place,shipped
+244,1/31/2022,244,244,81,513.68,6586.26,credit card,356 Hintze Street,processing
+245,10/15/2022,245,245,21,61.08,9978.5,PayPal,7567 Mitchell Parkway,delivered
+246,4/20/2022,246,246,46,132.12,1424.93,debit card,91 Green Ridge Terrace,delivered
+247,10/14/2022,247,247,79,391.11,7587.07,credit card,7011 Monument Road,pending
+248,4/10/2022,248,248,95,783.02,8322.46,PayPal,6306 Sunfield Point,delivered
+249,11/27/2022,249,249,86,138.29,5481.47,debit card,26911 Kropf Trail,shipped
+250,10/7/2022,250,250,98,60.21,354.7,cash,42591 Westport Park,processing
+251,4/5/2022,251,251,39,759.11,4161.84,cash,57 Nova Way,pending
+252,9/6/2022,252,252,100,674.92,6060.41,credit card,4 Waubesa Way,pending
+253,2/5/2022,253,253,44,769.27,8801.81,PayPal,017 West Junction,processing
+254,9/1/2022,254,254,47,987.18,2046.98,cash,9192 Linden Point,processing
+255,11/23/2022,255,255,10,705.57,6381.62,PayPal,409 Veith Road,processing
+256,4/26/2022,256,256,36,814.92,1841.98,PayPal,944 Ridgeway Trail,delivered
+257,9/12/2022,257,257,25,428.96,6968.43,cash,69 Northport Way,delivered
+258,12/22/2022,258,258,99,792.5,3632.89,PayPal,44200 Fisk Way,shipped
+259,8/3/2022,259,259,10,683.52,7518.25,debit card,807 Warbler Trail,delivered
+260,4/22/2022,260,260,61,20.02,705.1,debit card,93812 Delladonna Hill,pending
+261,2/23/2022,261,261,17,637.41,7401.74,cash,51623 Doe Crossing Street,processing
+262,6/20/2022,262,262,17,33.03,4532.71,debit card,7973 Rieder Avenue,processing
+263,7/14/2022,263,263,44,733.55,3351.24,cash,74 Florence Parkway,pending
+264,9/27/2022,264,264,83,360.71,4775.6,credit card,8 Talisman Center,processing
+265,3/22/2022,265,265,80,725.61,1417.29,PayPal,20777 New Castle Terrace,processing
+266,8/17/2022,266,266,31,561.49,4234.48,cash,2 Shasta Place,processing
+267,7/18/2022,267,267,40,199.47,9548.77,PayPal,58 Pleasure Plaza,processing
+268,1/17/2022,268,268,48,693.96,8649.0,credit card,97285 Sheridan Place,processing
+269,8/23/2022,269,269,16,625.37,9344.87,PayPal,415 Banding Junction,delivered
+270,3/6/2022,270,270,39,593.59,574.63,credit card,19 Haas Alley,shipped
+271,11/30/2022,271,271,99,638.97,5822.49,debit card,8589 Tennessee Lane,shipped
+272,10/13/2022,272,272,27,871.99,1808.75,debit card,6699 Bartelt Road,delivered
+273,12/19/2022,273,273,19,66.55,3020.36,PayPal,7665 Mandrake Drive,pending
+274,9/21/2022,274,274,55,468.68,6746.68,cash,13 Summer Ridge Pass,shipped
+275,12/17/2022,275,275,20,964.81,4059.28,credit card,28206 Porter Way,shipped
+276,8/23/2022,276,276,6,841.38,3110.06,credit card,4 Stang Trail,shipped
+277,7/16/2022,277,277,12,594.55,896.71,PayPal,84464 Crowley Trail,pending
+278,9/25/2022,278,278,53,564.85,2101.76,cash,12 Waxwing Hill,shipped
+279,7/9/2022,279,279,89,878.25,5941.44,debit card,4 Pleasure Center,processing
+280,7/20/2022,280,280,38,16.48,6727.03,cash,8 Cody Center,delivered
+281,3/23/2022,281,281,33,532.73,9549.67,cash,8344 Pearson Plaza,pending
+282,6/24/2022,282,282,33,806.23,6772.78,PayPal,13777 Charing Cross Park,shipped
+283,7/20/2022,283,283,64,184.19,1126.87,PayPal,56305 Hallows Parkway,delivered
+284,4/14/2022,284,284,4,303.31,4449.85,cash,914 Fulton Avenue,shipped
+285,1/25/2022,285,285,81,684.9,6858.92,cash,79 Anzinger Crossing,pending
+286,5/15/2022,286,286,88,246.93,300.39,debit card,47804 Sullivan Terrace,pending
+287,12/18/2022,287,287,6,774.09,914.35,credit card,12605 Havey Lane,delivered
+288,2/5/2022,288,288,15,382.05,8273.64,debit card,66090 Reindahl Junction,pending
+289,12/12/2022,289,289,20,757.2,4476.77,PayPal,3089 Eastwood Circle,pending
+290,11/6/2022,290,290,43,25.29,6742.76,cash,6 Granby Junction,shipped
+291,4/30/2022,291,291,68,982.26,2941.79,PayPal,451 Mallory Street,pending
+292,8/8/2022,292,292,99,983.2,7471.79,cash,73974 Chinook Road,pending
+293,9/3/2022,293,293,61,903.26,7743.77,debit card,1 Farragut Park,pending
+294,12/22/2022,294,294,27,250.41,8600.08,cash,8808 Helena Terrace,pending
+295,6/23/2022,295,295,44,852.17,2403.54,debit card,02 Lunder Trail,shipped
+296,10/14/2022,296,296,88,739.21,3303.56,debit card,4 Manley Avenue,shipped
+297,4/19/2022,297,297,5,100.99,4209.84,credit card,7 Lakewood Gardens Junction,delivered
+298,2/5/2022,298,298,45,283.51,794.74,cash,073 Doe Crossing Drive,shipped
+299,10/4/2022,299,299,44,908.08,9777.57,debit card,4380 Packers Road,delivered
+300,6/10/2022,300,300,31,440.43,9770.76,debit card,0 Farwell Lane,shipped
+301,2/25/2022,301,301,76,811.06,5869.36,PayPal,390 Karstens Alley,delivered
+302,4/21/2022,302,302,58,531.19,5785.74,cash,467 Bartelt Trail,delivered
+303,1/15/2022,303,303,25,711.62,595.78,cash,13 Blackbird Alley,delivered
+304,8/12/2022,304,304,26,890.43,3618.35,cash,376 Kennedy Drive,processing
+305,7/4/2022,305,305,19,425.98,5579.12,cash,684 Clemons Place,shipped
+306,2/5/2022,306,306,48,396.52,4776.45,PayPal,8090 Thompson Terrace,shipped
+307,10/25/2022,307,307,48,590.49,3428.93,debit card,996 Southridge Hill,processing
+308,6/10/2022,308,308,36,363.08,757.34,credit card,0914 Forster Terrace,pending
+309,2/22/2022,309,309,80,838.35,1286.15,cash,70 Clarendon Lane,pending
+310,7/6/2022,310,310,23,910.02,939.99,credit card,168 Fieldstone Center,pending
+311,4/23/2022,311,311,75,187.67,8545.77,debit card,2 Cottonwood Road,processing
+312,3/19/2022,312,312,46,694.82,9298.41,debit card,43 Becker Crossing,pending
+313,4/14/2022,313,313,93,86.83,772.55,credit card,378 Mallard Road,delivered
+314,11/20/2022,314,314,73,615.9,2491.63,credit card,56701 John Wall Way,shipped
+315,2/24/2022,315,315,92,907.89,7584.76,debit card,8 Golden Leaf Street,pending
+316,4/21/2022,316,316,100,165.27,532.37,PayPal,20705 Elmside Terrace,pending
+317,6/28/2022,317,317,21,244.79,3920.99,debit card,462 Shelley Trail,delivered
+318,3/13/2022,318,318,83,684.83,4267.71,PayPal,9073 Northwestern Circle,pending
+319,12/27/2022,319,319,97,125.49,6254.83,cash,88329 Warbler Pass,delivered
+320,1/21/2022,320,320,27,197.99,8610.1,debit card,566 Redwing Parkway,processing
+321,7/1/2022,321,321,53,249.61,4882.76,PayPal,85626 Westport Plaza,shipped
+322,5/29/2022,322,322,38,508.98,3193.77,cash,0 Chinook Junction,pending
+323,8/7/2022,323,323,3,650.12,4911.99,PayPal,91452 Express Road,pending
+324,6/20/2022,324,324,53,746.49,7695.08,cash,473 Fremont Drive,shipped
+325,9/20/2022,325,325,88,228.71,8137.96,credit card,7931 Thompson Drive,processing
+326,8/9/2022,326,326,13,77.09,5354.33,debit card,7 Nobel Avenue,shipped
+327,7/19/2022,327,327,34,162.19,2216.78,credit card,02 Arkansas Park,pending
+328,3/17/2022,328,328,20,163.04,7473.16,PayPal,7 Redwing Terrace,processing
+329,3/4/2022,329,329,77,992.04,1054.44,cash,3271 Longview Circle,delivered
+330,11/7/2022,330,330,27,28.48,8669.7,debit card,042 Mccormick Terrace,pending
+331,11/12/2022,331,331,6,227.52,4559.52,PayPal,3 Loeprich Crossing,processing
+332,2/23/2022,332,332,90,755.36,808.34,PayPal,18433 Acker Drive,pending
+333,4/16/2022,333,333,67,698.0,1058.07,cash,0413 Gale Way,delivered
+334,3/3/2022,334,334,39,769.5,3224.61,cash,539 Beilfuss Court,pending
+335,8/5/2022,335,335,55,896.23,1312.08,cash,63321 Eagle Crest Place,processing
+336,4/26/2022,336,336,95,485.78,4940.72,cash,43645 Service Terrace,pending
+337,6/5/2022,337,337,46,853.09,5566.61,credit card,8538 Brickson Park Trail,processing
+338,9/6/2022,338,338,25,490.84,18.57,credit card,47998 Huxley Trail,pending
+339,8/16/2022,339,339,62,244.7,8579.18,PayPal,4647 Division Plaza,pending
+340,6/15/2022,340,340,47,127.03,892.29,credit card,7133 Northport Pass,delivered
+341,6/25/2022,341,341,75,463.46,3543.73,debit card,62 Northland Plaza,shipped
+342,10/18/2022,342,342,49,203.03,2769.72,cash,4 Sage Parkway,processing
+343,4/12/2022,343,343,17,60.41,9528.04,cash,2946 Green Ridge Hill,shipped
+344,8/5/2022,344,344,19,247.3,6473.97,debit card,0871 Tennyson Avenue,delivered
+345,10/11/2022,345,345,75,513.68,4355.42,cash,3 Menomonie Circle,processing
+346,12/9/2022,346,346,61,817.98,4731.62,cash,4 Hoepker Court,pending
+347,2/3/2022,347,347,99,832.32,4199.69,debit card,53932 Holmberg Trail,processing
+348,10/27/2022,348,348,100,816.45,4700.86,PayPal,30596 Mallard Avenue,processing
+349,11/17/2022,349,349,26,433.11,4475.85,PayPal,1531 Prairie Rose Hill,pending
+350,3/20/2022,350,350,89,312.7,2335.58,debit card,36657 Jackson Trail,processing
+351,8/2/2022,351,351,72,788.31,6219.69,debit card,2 Pawling Alley,pending
+352,8/14/2022,352,352,32,597.3,9743.86,debit card,71068 High Crossing Street,delivered
+353,6/7/2022,353,353,48,906.02,1516.29,debit card,712 5th Center,delivered
+354,6/18/2022,354,354,46,930.01,4315.3,PayPal,78 Anderson Drive,shipped
+355,11/28/2022,355,355,8,42.38,3162.5,credit card,41163 Pleasure Plaza,shipped
+356,9/4/2022,356,356,21,113.5,9264.28,debit card,82 Elgar Pass,pending
+357,12/30/2022,357,357,99,946.14,8217.0,PayPal,702 Gale Crossing,shipped
+358,2/25/2022,358,358,89,302.78,8594.59,credit card,937 Mesta Circle,processing
+359,7/27/2022,359,359,11,101.74,8416.09,PayPal,2 Stone Corner Junction,pending
+360,5/17/2022,360,360,18,844.23,6066.2,PayPal,1025 Chinook Road,shipped
+361,12/15/2022,361,361,90,522.12,777.51,debit card,28 Mayfield Drive,pending
+362,7/7/2022,362,362,30,728.7,5833.76,debit card,95468 Service Plaza,processing
+363,6/9/2022,363,363,7,616.86,5972.39,credit card,873 Dapin Hill,pending
+364,12/6/2022,364,364,3,411.3,1815.9,credit card,4249 Golden Leaf Place,shipped
+365,12/17/2022,365,365,31,745.79,5869.06,PayPal,776 Ridge Oak Parkway,processing
+366,1/1/2022,366,366,52,893.39,3434.22,debit card,2 Center Junction,processing
+367,12/8/2022,367,367,91,313.88,9971.26,PayPal,31 Anthes Lane,shipped
+368,7/2/2022,368,368,73,610.98,3415.06,cash,74869 Utah Hill,shipped
+369,7/25/2022,369,369,65,836.14,8271.91,debit card,851 Sachtjen Terrace,delivered
+370,2/15/2022,370,370,14,344.55,1887.2,credit card,6 Thackeray Parkway,delivered
+371,5/31/2022,371,371,21,707.03,6726.29,PayPal,36 Welch Drive,shipped
+372,5/25/2022,372,372,77,736.48,3442.45,cash,18 Westport Court,processing
+373,11/29/2022,373,373,84,628.18,344.95,debit card,73 4th Avenue,pending
+374,6/9/2022,374,374,44,589.92,2060.62,credit card,197 Blue Bill Park Road,processing
+375,2/14/2022,375,375,5,491.37,995.09,cash,1 Starling Point,delivered
+376,3/21/2022,376,376,10,174.5,66.41,credit card,39 Lillian Place,delivered
+377,3/24/2022,377,377,71,959.63,1688.33,debit card,3845 Brown Drive,processing
+378,8/22/2022,378,378,7,914.91,944.02,debit card,9 Alpine Circle,processing
+379,6/18/2022,379,379,32,899.01,6218.65,cash,12425 Vidon Hill,delivered
+380,8/2/2022,380,380,16,105.71,9068.2,PayPal,18 Kingsford Plaza,processing
+381,5/29/2022,381,381,54,289.55,298.5,credit card,6 Merry Junction,processing
+382,7/10/2022,382,382,36,697.36,6839.02,debit card,2 Green Ridge Way,shipped
+383,4/20/2022,383,383,34,228.25,705.42,debit card,08 Ramsey Terrace,delivered
+384,12/18/2022,384,384,21,759.7,5010.38,debit card,80 Mosinee Junction,processing
+385,11/20/2022,385,385,87,763.47,3627.9,PayPal,763 Jackson Circle,processing
+386,3/1/2022,386,386,75,20.01,4781.84,cash,43528 Clove Center,delivered
+387,3/2/2022,387,387,5,781.52,7942.25,cash,9607 Farragut Drive,delivered
+388,12/5/2022,388,388,54,453.33,91.9,cash,3706 Del Sol Way,delivered
+389,1/31/2022,389,389,18,956.95,5691.39,PayPal,644 Bartelt Way,pending
+390,6/16/2022,390,390,8,322.45,9960.26,PayPal,438 Sundown Court,shipped
+391,8/12/2022,391,391,18,599.9,6587.82,cash,5020 Sachtjen Center,pending
+392,4/11/2022,392,392,96,128.69,1806.23,cash,28 Lyons Way,shipped
+393,3/18/2022,393,393,64,420.71,9969.57,debit card,00 Moose Avenue,pending
+394,4/21/2022,394,394,22,490.82,3587.36,credit card,244 Farwell Court,processing
+395,4/8/2022,395,395,11,155.98,6367.94,credit card,80665 Hollow Ridge Drive,pending
+396,8/5/2022,396,396,88,113.39,5121.09,cash,05 Crest Line Place,shipped
+397,11/13/2022,397,397,60,510.38,1219.6,debit card,9963 Maryland Center,pending
+398,4/29/2022,398,398,3,773.22,5718.45,cash,67 Kensington Court,pending
+399,10/29/2022,399,399,6,452.37,754.27,PayPal,1938 Forest Pass,shipped
+400,4/23/2022,400,400,92,329.25,7762.97,credit card,450 La Follette Terrace,shipped
+401,9/14/2022,401,401,89,688.09,7223.22,debit card,16 Monica Trail,delivered
+402,5/27/2022,402,402,25,876.86,6058.5,PayPal,1 Delladonna Drive,shipped
+403,6/26/2022,403,403,3,644.47,4450.12,PayPal,5 Monica Crossing,shipped
+404,5/23/2022,404,404,17,846.27,4273.61,debit card,34 Ridgeview Drive,shipped
+405,7/6/2022,405,405,12,211.65,7608.1,PayPal,7 Novick Avenue,delivered
+406,1/7/2022,406,406,37,912.86,2974.15,cash,2 Eliot Lane,pending
+407,6/15/2022,407,407,47,758.08,462.85,PayPal,9 Warbler Road,pending
+408,11/11/2022,408,408,47,171.21,1061.85,credit card,18 Lawn Hill,processing
+409,5/16/2022,409,409,80,752.89,7135.67,credit card,7 Annamark Parkway,processing
+410,7/7/2022,410,410,4,171.98,1271.2,debit card,005 Ryan Alley,processing
+411,12/19/2022,411,411,27,579.46,7925.38,credit card,8 Lukken Point,processing
+412,1/25/2022,412,412,10,427.39,5293.03,PayPal,90166 Burrows Junction,shipped
+413,3/19/2022,413,413,11,545.41,8554.67,debit card,4953 David Parkway,pending
+414,2/27/2022,414,414,50,93.72,436.96,cash,5 Dawn Park,shipped
+415,8/27/2022,415,415,68,436.71,3011.2,credit card,1 Briar Crest Center,delivered
+416,1/22/2022,416,416,74,464.86,5251.94,PayPal,74172 Melvin Drive,delivered
+417,5/4/2022,417,417,36,906.46,102.12,PayPal,0350 Chive Center,processing
+418,11/16/2022,418,418,30,774.79,4735.55,debit card,153 Lindbergh Road,pending
+419,3/24/2022,419,419,53,751.03,3726.0,credit card,89 Kingsford Place,delivered
+420,11/1/2022,420,420,77,458.32,6268.18,cash,53697 Fremont Court,shipped
+421,12/16/2022,421,421,61,188.84,2003.46,debit card,96058 Holy Cross Lane,delivered
+422,3/19/2022,422,422,57,867.36,4978.22,PayPal,86444 Cottonwood Drive,processing
+423,7/8/2022,423,423,82,887.05,2872.88,cash,976 Oak Valley Junction,delivered
+424,1/22/2022,424,424,94,269.71,4230.12,debit card,50 David Way,delivered
+425,9/16/2022,425,425,39,723.51,3623.21,PayPal,2475 Brentwood Way,shipped
+426,5/27/2022,426,426,19,368.81,4539.6,debit card,9 Anhalt Plaza,processing
+427,8/16/2022,427,427,52,276.83,6460.9,credit card,84371 Johnson Circle,shipped
+428,9/9/2022,428,428,17,326.55,2008.21,debit card,3958 Granby Road,pending
+429,7/24/2022,429,429,31,363.02,1268.98,PayPal,8201 Melrose Place,processing
+430,2/21/2022,430,430,10,564.29,6891.25,cash,9 Shasta Crossing,pending
+431,7/23/2022,431,431,35,806.12,6206.87,PayPal,8 Porter Junction,processing
+432,3/26/2022,432,432,3,233.15,7092.5,debit card,37143 Ludington Circle,delivered
+433,12/28/2022,433,433,95,981.79,6251.3,cash,1 Dennis Circle,pending
+434,9/13/2022,434,434,36,306.19,3965.44,credit card,10085 Hagan Crossing,shipped
+435,6/10/2022,435,435,71,172.54,4736.35,debit card,30 Jackson Circle,shipped
+436,12/25/2022,436,436,87,321.03,6494.68,cash,63 Di Loreto Circle,delivered
+437,3/2/2022,437,437,42,463.47,2374.64,PayPal,60 Texas Road,processing
+438,11/15/2022,438,438,40,487.85,9210.1,debit card,4071 Westerfield Street,shipped
+439,7/13/2022,439,439,82,169.09,9700.63,credit card,13 Johnson Center,delivered
+440,1/22/2022,440,440,29,240.69,4955.56,debit card,26936 Merrick Plaza,pending
+441,1/29/2022,441,441,32,640.94,8191.01,credit card,759 Ridgeway Trail,shipped
+442,5/21/2022,442,442,92,756.42,8758.72,cash,8044 Stone Corner Alley,shipped
+443,5/29/2022,443,443,2,583.46,2431.48,debit card,317 Westport Terrace,delivered
+444,6/13/2022,444,444,25,393.68,728.95,debit card,6 Magdeline Circle,shipped
+445,2/15/2022,445,445,42,316.99,5377.25,credit card,079 Butternut Drive,pending
+446,7/2/2022,446,446,34,686.66,9571.71,cash,40253 Graedel Way,shipped
+447,3/1/2022,447,447,22,189.34,3805.45,debit card,362 Esker Way,pending
+448,3/3/2022,448,448,8,234.44,5869.58,PayPal,26869 Schurz Plaza,delivered
+449,2/28/2022,449,449,73,836.12,4174.79,debit card,66 Onsgard Junction,pending
+450,11/27/2022,450,450,70,940.96,2969.25,debit card,9 Lakewood Hill,delivered
+451,7/9/2022,451,451,61,408.82,5413.23,credit card,67 Union Parkway,shipped
+452,7/23/2022,452,452,76,732.27,5196.84,credit card,4446 Independence Road,pending
+453,1/4/2022,453,453,82,559.71,757.68,credit card,15 Russell Way,processing
+454,12/5/2022,454,454,33,570.04,4164.92,credit card,0 Hoard Road,delivered
+455,8/22/2022,455,455,66,791.16,7989.92,debit card,37947 Alpine Terrace,processing
+456,6/27/2022,456,456,92,140.51,4232.16,PayPal,9027 Oneill Hill,delivered
+457,9/28/2022,457,457,31,908.98,1119.91,PayPal,8797 Lukken Lane,pending
+458,5/17/2022,458,458,20,211.45,5317.93,debit card,7958 Swallow Center,delivered
+459,12/4/2022,459,459,68,979.63,7418.96,PayPal,92 Schiller Lane,pending
+460,1/16/2022,460,460,67,977.39,5017.51,PayPal,3 Kropf Point,shipped
+461,6/28/2022,461,461,87,853.54,2718.13,credit card,841 Dawn Lane,delivered
+462,11/6/2022,462,462,65,477.72,6014.73,PayPal,8400 1st Point,delivered
+463,2/27/2022,463,463,46,932.57,8537.17,credit card,80978 Old Gate Avenue,delivered
+464,3/10/2022,464,464,92,829.6,1855.67,cash,3783 Cottonwood Pass,pending
+465,9/1/2022,465,465,83,896.15,1965.47,PayPal,0 Derek Crossing,processing
+466,6/25/2022,466,466,2,553.95,8501.36,cash,4 Miller Terrace,delivered
+467,12/23/2022,467,467,89,829.28,1065.05,cash,8 Waubesa Hill,delivered
+468,12/3/2022,468,468,56,666.08,8285.14,cash,0 Village Drive,pending
+469,4/19/2022,469,469,87,675.22,8280.3,debit card,8734 Dayton Trail,shipped
+470,9/18/2022,470,470,65,763.87,5707.84,PayPal,66 Meadow Valley Hill,processing
+471,2/26/2022,471,471,39,87.11,4873.67,PayPal,428 Mcguire Alley,processing
+472,5/10/2022,472,472,20,863.32,5621.68,credit card,51 Charing Cross Park,processing
+473,9/9/2022,473,473,73,813.96,3077.41,PayPal,7943 Fordem Way,delivered
+474,9/29/2022,474,474,17,547.43,9647.48,PayPal,85 Hazelcrest Park,delivered
+475,10/5/2022,475,475,2,414.47,2689.48,credit card,08894 Laurel Street,delivered
+476,5/6/2022,476,476,20,60.25,9316.39,debit card,81 Talisman Circle,pending
+477,1/2/2022,477,477,4,170.87,3554.8,PayPal,9 Lukken Junction,shipped
+478,9/15/2022,478,478,30,168.38,7994.67,cash,000 Redwing Hill,processing
+479,7/22/2022,479,479,63,416.31,2604.59,cash,56832 Myrtle Drive,delivered
+480,6/4/2022,480,480,65,934.31,7381.64,debit card,844 Packers Circle,shipped
+481,12/14/2022,481,481,10,864.93,4126.77,credit card,9169 Crownhardt Junction,processing
+482,7/18/2022,482,482,90,492.87,4205.78,debit card,73992 Fallview Parkway,pending
+483,3/7/2022,483,483,34,619.07,7254.33,PayPal,1487 Hauk Crossing,processing
+484,1/28/2022,484,484,41,760.01,2776.82,debit card,37225 Dakota Way,processing
+485,7/25/2022,485,485,23,505.19,1474.85,PayPal,771 Division Park,shipped
+486,2/20/2022,486,486,78,590.69,9232.65,cash,1 Monument Street,delivered
+487,1/26/2022,487,487,87,50.51,690.93,credit card,7435 Schiller Crossing,shipped
+488,9/9/2022,488,488,34,256.99,7690.4,debit card,8853 Quincy Junction,shipped
+489,9/10/2022,489,489,84,610.3,3819.91,credit card,97 Thompson Avenue,pending
+490,8/7/2022,490,490,17,274.51,5647.89,cash,0343 Pond Trail,delivered
+491,10/30/2022,491,491,67,261.52,8865.45,debit card,21829 Roth Way,shipped
+492,3/7/2022,492,492,19,684.82,554.39,cash,43 Fordem Avenue,processing
+493,10/24/2022,493,493,48,63.54,2268.48,PayPal,05 Clove Street,delivered
+494,6/26/2022,494,494,5,289.63,2798.76,debit card,025 Basil Parkway,pending
+495,4/15/2022,495,495,67,600.92,8548.44,credit card,3111 Dennis Circle,pending
+496,7/27/2022,496,496,5,422.69,1627.37,credit card,692 Arapahoe Center,processing
+497,4/10/2022,497,497,47,2.61,860.66,cash,943 Memorial Hill,pending
+498,12/5/2022,498,498,7,617.94,6621.43,debit card,800 Miller Trail,pending
+499,6/8/2022,499,499,37,976.78,3209.62,cash,147 Corben Center,processing
+500,8/6/2022,500,500,58,877.06,1780.8,cash,12979 Red Cloud Place,pending
+501,10/26/2022,501,501,92,158.94,3088.49,PayPal,2808 Sauthoff Place,pending
+502,2/28/2022,502,502,34,448.14,6104.92,cash,1 Fairfield Circle,pending
+503,6/9/2022,503,503,10,790.66,3787.33,debit card,39 Village Avenue,delivered
+504,9/15/2022,504,504,8,977.99,3098.88,cash,19066 Coleman Place,pending
+505,5/6/2022,505,505,16,301.38,8838.21,PayPal,95441 Tony Hill,delivered
+506,5/20/2022,506,506,61,451.93,6595.45,cash,74 Ridge Oak Avenue,delivered
+507,10/12/2022,507,507,9,330.56,7304.18,PayPal,53 Washington Alley,delivered
+508,10/12/2022,508,508,54,540.94,8975.24,PayPal,365 Dayton Alley,pending
+509,12/12/2022,509,509,43,37.34,8365.66,debit card,138 Dottie Lane,pending
+510,3/21/2022,510,510,97,287.1,5202.22,credit card,25 Westport Crossing,shipped
+511,7/4/2022,511,511,22,406.69,9681.14,PayPal,129 Crowley Place,delivered
+512,9/11/2022,512,512,30,977.44,6378.32,PayPal,41 Golf View Trail,processing
+513,9/9/2022,513,513,71,235.17,4821.02,debit card,327 Hauk Avenue,delivered
+514,9/18/2022,514,514,87,196.98,600.67,debit card,0 Waxwing Street,shipped
+515,12/3/2022,515,515,7,947.73,4761.81,credit card,169 Mayfield Hill,delivered
+516,11/12/2022,516,516,31,22.57,7552.42,PayPal,00 Mifflin Junction,processing
+517,11/6/2022,517,517,88,765.25,9846.12,debit card,4 Mccormick Avenue,pending
+518,11/24/2022,518,518,23,170.0,4770.18,PayPal,393 Corscot Court,processing
+519,5/12/2022,519,519,76,289.11,611.08,cash,3187 Sunbrook Center,processing
+520,8/1/2022,520,520,63,505.31,5872.66,credit card,33022 Bluejay Alley,shipped
+521,11/7/2022,521,521,66,578.27,9618.18,cash,464 Tennyson Parkway,processing
+522,7/9/2022,522,522,61,35.48,8247.91,debit card,313 Hermina Point,pending
+523,10/4/2022,523,523,15,577.18,1359.85,PayPal,68 Kenwood Park,pending
+524,12/3/2022,524,524,55,675.62,6279.97,PayPal,80354 Ryan Plaza,pending
+525,7/14/2022,525,525,1,304.63,6871.5,cash,5 Victoria Drive,delivered
+526,12/4/2022,526,526,18,376.33,7154.41,credit card,1892 Center Circle,shipped
+527,10/31/2022,527,527,40,858.79,7436.59,debit card,90994 Nancy Trail,shipped
+528,10/4/2022,528,528,21,712.52,1163.38,cash,6 Farmco Trail,pending
+529,8/12/2022,529,529,4,566.93,9701.88,debit card,6 Dottie Court,pending
+530,8/11/2022,530,530,47,177.55,8591.55,PayPal,9 Gale Place,delivered
+531,9/20/2022,531,531,34,989.83,9531.28,cash,1 Gina Place,shipped
+532,11/5/2022,532,532,8,189.83,8753.28,PayPal,0 Sutteridge Terrace,delivered
+533,5/22/2022,533,533,88,792.26,9557.58,cash,45 Northport Hill,shipped
+534,11/1/2022,534,534,66,184.41,8860.09,PayPal,3 Oakridge Alley,shipped
+535,5/3/2022,535,535,63,243.53,449.99,cash,3 Southridge Junction,pending
+536,3/29/2022,536,536,84,82.13,3027.15,credit card,1 Donald Pass,processing
+537,9/24/2022,537,537,63,937.26,3765.97,credit card,69 Havey Alley,pending
+538,9/8/2022,538,538,34,780.59,503.41,credit card,8 Helena Place,shipped
+539,7/3/2022,539,539,30,151.58,6025.23,PayPal,6448 Scofield Place,delivered
+540,6/6/2022,540,540,72,865.52,1153.39,debit card,742 Cordelia Circle,shipped
+541,7/29/2022,541,541,77,296.08,5265.67,debit card,51 Iowa Junction,shipped
+542,12/3/2022,542,542,70,302.57,3527.89,PayPal,066 Spohn Circle,pending
+543,8/30/2022,543,543,10,483.67,4311.12,cash,06046 Merry Alley,pending
+544,1/30/2022,544,544,44,1.03,1935.78,credit card,3 Vahlen Point,processing
+545,6/24/2022,545,545,23,600.29,7535.17,cash,56 Service Center,shipped
+546,4/18/2022,546,546,9,338.73,9908.34,PayPal,67666 Bowman Center,processing
+547,2/16/2022,547,547,9,666.63,947.67,credit card,0 Dovetail Parkway,delivered
+548,6/4/2022,548,548,35,818.77,4331.34,cash,29 Green Hill,delivered
+549,11/12/2022,549,549,75,53.79,1855.42,cash,44 Nobel Trail,shipped
+550,10/26/2022,550,550,2,470.63,2915.26,cash,18520 Warner Terrace,delivered
+551,3/15/2022,551,551,91,655.53,8448.37,credit card,7399 Melody Parkway,shipped
+552,8/14/2022,552,552,33,37.54,1679.3,debit card,26 Bunting Trail,processing
+553,6/13/2022,553,553,39,609.88,5365.02,debit card,1 Mccormick Place,delivered
+554,6/11/2022,554,554,61,360.37,8444.96,PayPal,4971 Farwell Trail,shipped
+555,1/10/2022,555,555,84,963.92,9856.63,cash,49 Sutherland Parkway,pending
+556,9/26/2022,556,556,96,36.81,6972.39,cash,7008 Logan Court,delivered
+557,3/6/2022,557,557,45,60.63,1179.8,credit card,99 Dunning Parkway,processing
+558,4/11/2022,558,558,69,679.7,3324.16,debit card,66449 Waywood Road,processing
+559,9/27/2022,559,559,39,924.29,2563.92,debit card,7179 Superior Place,pending
+560,2/1/2022,560,560,82,850.25,7831.43,credit card,401 Lunder Lane,shipped
+561,6/30/2022,561,561,87,568.75,2697.93,cash,18 Morrow Road,pending
+562,2/10/2022,562,562,38,652.98,4911.43,cash,3695 Granby Lane,shipped
+563,11/28/2022,563,563,54,699.95,2588.5,cash,73 Starling Way,shipped
+564,8/31/2022,564,564,19,709.87,7191.64,debit card,26816 Paget Terrace,shipped
+565,12/3/2022,565,565,57,568.51,6584.9,cash,608 Oneill Lane,processing
+566,1/26/2022,566,566,36,56.85,9055.23,debit card,1066 Anthes Alley,shipped
+567,10/3/2022,567,567,74,781.1,7277.4,debit card,09846 Tomscot Place,pending
+568,6/13/2022,568,568,25,807.24,801.4,PayPal,131 Knutson Plaza,delivered
+569,3/31/2022,569,569,66,703.64,1609.71,cash,2 Green Terrace,delivered
+570,7/20/2022,570,570,64,937.46,5109.65,debit card,9327 Moland Trail,pending
+571,12/14/2022,571,571,62,618.5,8712.55,PayPal,996 Sutherland Parkway,processing
+572,8/14/2022,572,572,1,327.1,4356.98,debit card,50 Schlimgen Avenue,processing
+573,8/11/2022,573,573,32,134.56,3504.03,debit card,262 Russell Trail,processing
+574,8/20/2022,574,574,91,217.34,9926.13,PayPal,0 Prentice Center,processing
+575,8/8/2022,575,575,29,22.65,3116.46,PayPal,2 Declaration Crossing,processing
+576,2/15/2022,576,576,53,135.2,1885.77,credit card,8 Golf View Lane,pending
+577,6/15/2022,577,577,41,452.11,3249.41,debit card,811 Kinsman Parkway,processing
+578,3/5/2022,578,578,90,423.66,2977.9,debit card,77 Texas Parkway,shipped
+579,7/23/2022,579,579,32,110.95,8553.05,PayPal,60269 Sutherland Street,delivered
+580,10/24/2022,580,580,54,695.73,3874.81,PayPal,874 Russell Hill,pending
+581,10/28/2022,581,581,87,915.13,4698.21,PayPal,386 Dunning Parkway,shipped
+582,9/17/2022,582,582,80,137.98,6102.5,PayPal,316 Meadow Vale Circle,processing
+583,8/17/2022,583,583,72,397.29,5830.63,cash,315 Manitowish Lane,shipped
+584,7/4/2022,584,584,86,272.26,382.57,cash,7 Doe Crossing Point,shipped
+585,3/9/2022,585,585,31,811.6,6149.41,cash,40788 Lukken Street,shipped
+586,4/1/2022,586,586,57,937.85,5014.01,credit card,9492 Sugar Crossing,pending
+587,9/29/2022,587,587,32,826.04,5172.22,cash,6756 Dexter Alley,processing
+588,8/20/2022,588,588,19,647.27,4765.78,cash,27 Talmadge Terrace,delivered
+589,5/10/2022,589,589,78,319.21,5027.27,cash,562 Lillian Hill,shipped
+590,6/11/2022,590,590,78,203.32,6312.4,credit card,988 Pleasure Junction,delivered
+591,7/11/2022,591,591,42,4.21,8037.95,PayPal,67 Carey Alley,shipped
+592,1/26/2022,592,592,29,298.3,9378.65,cash,8223 John Wall Center,processing
+593,1/31/2022,593,593,90,520.04,7988.3,debit card,5 Donald Point,shipped
+594,4/18/2022,594,594,8,966.8,2272.12,PayPal,66383 Anzinger Trail,delivered
+595,10/27/2022,595,595,4,96.19,6269.26,cash,97524 Dayton Park,shipped
+596,3/15/2022,596,596,22,822.87,8058.74,PayPal,7 Meadow Valley Avenue,shipped
+597,8/23/2022,597,597,52,52.66,3121.36,cash,9 Declaration Plaza,shipped
+598,4/3/2022,598,598,62,561.96,6986.14,debit card,62686 Summerview Plaza,shipped
+599,8/31/2022,599,599,99,902.8,9737.94,credit card,7235 Lakeland Drive,processing
+600,7/24/2022,600,600,44,830.58,775.46,PayPal,94032 Corry Junction,delivered
+601,1/13/2022,601,601,33,744.46,7720.47,cash,5 Forest Dale Trail,processing
+602,5/18/2022,602,602,49,659.83,2274.01,credit card,83 Schiller Court,processing
+603,5/4/2022,603,603,76,911.54,5127.66,credit card,6837 Linden Place,shipped
+604,12/30/2022,604,604,48,593.58,7912.06,cash,81696 Stang Street,delivered
+605,7/16/2022,605,605,77,302.61,5860.21,debit card,3182 Stephen Avenue,shipped
+606,3/30/2022,606,606,55,427.21,5096.13,credit card,16755 Emmet Center,pending
+607,6/10/2022,607,607,97,822.59,5241.97,PayPal,01 Bellgrove Avenue,delivered
+608,4/19/2022,608,608,1,537.18,3538.62,cash,85 Blue Bill Park Lane,pending
+609,9/6/2022,609,609,11,872.86,8868.36,PayPal,21 Fuller Road,delivered
+610,5/22/2022,610,610,52,600.58,6138.38,cash,1906 Lotheville Place,delivered
+611,8/2/2022,611,611,28,922.14,6895.33,debit card,17451 1st Trail,pending
+612,10/15/2022,612,612,64,585.32,4393.08,debit card,04303 Schiller Avenue,pending
+613,10/13/2022,613,613,51,952.38,27.76,credit card,718 Luster Street,processing
+614,4/17/2022,614,614,95,990.1,8549.92,PayPal,49872 Waubesa Drive,processing
+615,10/8/2022,615,615,49,4.2,3211.28,cash,6172 Dakota Pass,delivered
+616,6/10/2022,616,616,32,703.94,7905.58,PayPal,34830 Debra Plaza,processing
+617,6/14/2022,617,617,47,563.63,8330.37,cash,88 Haas Road,pending
+618,11/5/2022,618,618,5,537.42,1918.4,credit card,96548 Kings Place,processing
+619,2/26/2022,619,619,30,358.7,7812.76,PayPal,875 Melody Hill,delivered
+620,8/29/2022,620,620,87,310.29,3642.84,cash,39 Londonderry Alley,processing
+621,6/16/2022,621,621,3,50.75,1292.66,PayPal,57254 Merchant Point,pending
+622,11/30/2022,622,622,41,574.69,837.39,debit card,1 Pierstorff Point,processing
+623,1/16/2022,623,623,23,791.66,454.06,debit card,50086 Granby Road,pending
+624,4/12/2022,624,624,16,218.25,4338.38,debit card,2 Cherokee Way,pending
+625,5/28/2022,625,625,19,448.27,5055.05,credit card,8742 Canary Terrace,delivered
+626,8/2/2022,626,626,87,863.33,1678.89,credit card,532 Bashford Avenue,shipped
+627,4/13/2022,627,627,24,115.78,2924.54,cash,1 Continental Hill,delivered
+628,1/9/2022,628,628,93,691.78,5187.94,debit card,7005 Shopko Alley,delivered
+629,10/3/2022,629,629,25,812.15,579.87,PayPal,4 Melody Center,delivered
+630,10/12/2022,630,630,28,81.23,9930.75,cash,44107 Schlimgen Trail,delivered
+631,6/5/2022,631,631,22,749.12,5073.34,PayPal,5 Mccormick Lane,pending
+632,2/10/2022,632,632,12,770.68,1824.71,credit card,5272 Meadow Vale Street,shipped
+633,1/10/2022,633,633,37,51.11,4781.2,PayPal,8155 Magdeline Drive,processing
+634,5/12/2022,634,634,47,232.46,6020.08,PayPal,974 Gulseth Road,delivered
+635,2/12/2022,635,635,43,97.93,4734.53,debit card,53 Caliangt Lane,pending
+636,1/18/2022,636,636,62,323.3,7682.78,PayPal,2210 Homewood Avenue,delivered
+637,4/8/2022,637,637,72,984.9,7161.62,PayPal,20 Lindbergh Street,pending
+638,3/14/2022,638,638,74,489.33,1759.61,debit card,2940 Cottonwood Place,delivered
+639,6/22/2022,639,639,97,15.31,347.47,debit card,41 Maryland Way,pending
+640,11/8/2022,640,640,97,925.61,9892.62,credit card,028 Quincy Park,delivered
+641,2/26/2022,641,641,62,648.55,1751.54,debit card,19898 Mallard Pass,delivered
+642,3/15/2022,642,642,74,462.16,6087.88,debit card,30367 Mendota Pass,delivered
+643,8/27/2022,643,643,62,475.69,7882.67,cash,42153 Butterfield Drive,pending
+644,11/9/2022,644,644,21,634.86,9890.79,cash,34 7th Crossing,pending
+645,6/4/2022,645,645,66,29.69,3700.55,PayPal,2 Melby Plaza,pending
+646,4/6/2022,646,646,8,165.43,3787.04,debit card,2 Acker Parkway,delivered
+647,6/2/2022,647,647,91,791.18,51.55,cash,576 Summit Court,shipped
+648,6/15/2022,648,648,22,375.81,9300.76,debit card,124 Coolidge Trail,pending
+649,7/4/2022,649,649,97,330.1,1535.08,debit card,8 Forster Place,pending
+650,2/11/2022,650,650,19,875.17,8643.54,PayPal,54 Chinook Center,pending
+651,6/6/2022,651,651,67,795.48,6629.65,debit card,02 John Wall Lane,processing
+652,10/18/2022,652,652,47,446.96,1755.74,cash,03 Anzinger Road,shipped
+653,2/28/2022,653,653,36,540.55,9648.89,debit card,4 Melrose Trail,delivered
+654,1/4/2022,654,654,2,548.37,5674.22,credit card,0 Parkside Hill,delivered
+655,8/19/2022,655,655,8,554.61,6165.31,debit card,8 Lakewood Road,pending
+656,3/19/2022,656,656,87,609.79,4003.56,credit card,2 Meadow Valley Pass,delivered
+657,2/15/2022,657,657,12,736.84,1574.19,PayPal,342 Birchwood Way,delivered
+658,1/24/2022,658,658,54,831.68,8776.85,cash,465 Gateway Place,pending
+659,10/16/2022,659,659,29,335.51,9960.44,debit card,5283 Logan Drive,delivered
+660,10/11/2022,660,660,43,6.4,1412.57,debit card,9 Vahlen Point,delivered
+661,2/24/2022,661,661,88,145.3,2947.11,debit card,1 Ilene Street,processing
+662,5/4/2022,662,662,11,869.75,8370.03,credit card,37 Ryan Junction,delivered
+663,12/10/2022,663,663,46,129.42,5744.29,cash,44535 Heffernan Junction,processing
+664,8/26/2022,664,664,5,225.35,6138.11,PayPal,4 Bowman Center,pending
+665,8/18/2022,665,665,75,968.56,8538.32,PayPal,3 Eggendart Place,shipped
+666,1/3/2022,666,666,10,129.69,9014.66,debit card,36436 Corscot Circle,pending
+667,2/2/2022,667,667,63,655.58,5890.8,PayPal,965 Birchwood Lane,processing
+668,4/8/2022,668,668,66,970.9,9592.0,PayPal,48273 Farmco Point,processing
+669,1/10/2022,669,669,25,753.21,4643.0,PayPal,628 Barby Drive,processing
+670,6/10/2022,670,670,3,491.05,1754.85,cash,47 Shasta Pass,shipped
+671,11/4/2022,671,671,56,853.09,2359.35,credit card,624 Gulseth Parkway,processing
+672,2/2/2022,672,672,53,113.73,167.87,PayPal,60567 Meadow Valley Trail,shipped
+673,4/14/2022,673,673,81,519.38,8318.06,credit card,4 Hauk Terrace,delivered
+674,3/22/2022,674,674,36,931.42,5465.75,cash,1975 Colorado Terrace,pending
+675,8/30/2022,675,675,62,644.83,663.38,PayPal,9866 Birchwood Way,shipped
+676,2/16/2022,676,676,36,896.31,2404.8,credit card,28 Fremont Park,pending
+677,11/4/2022,677,677,16,107.53,8404.27,credit card,99 Autumn Leaf Park,processing
+678,3/10/2022,678,678,5,5.91,2330.53,credit card,79926 Cascade Street,delivered
+679,9/18/2022,679,679,46,332.03,5857.17,PayPal,231 Merchant Lane,delivered
+680,9/12/2022,680,680,67,326.45,7465.24,cash,77 Thackeray Avenue,shipped
+681,4/12/2022,681,681,87,308.5,1723.99,PayPal,19 Buena Vista Park,delivered
+682,1/19/2022,682,682,22,582.98,1548.18,credit card,96 Bobwhite Circle,processing
+683,11/18/2022,683,683,29,803.12,1273.9,cash,84 Lillian Avenue,pending
+684,1/31/2022,684,684,87,272.54,1415.24,cash,89531 Eliot Way,processing
+685,11/16/2022,685,685,15,823.41,2025.87,cash,0 Swallow Plaza,pending
+686,2/3/2022,686,686,3,535.78,7865.01,cash,51 Pankratz Crossing,delivered
+687,3/4/2022,687,687,62,721.41,4549.9,credit card,6 Dayton Court,delivered
+688,11/23/2022,688,688,42,852.46,3165.2,credit card,02963 Burning Wood Point,shipped
+689,8/31/2022,689,689,28,68.99,9791.52,debit card,21 Cascade Circle,delivered
+690,3/30/2022,690,690,99,885.71,1838.51,debit card,60170 Dunning Road,delivered
+691,12/29/2022,691,691,64,6.0,917.91,cash,8622 Esker Hill,delivered
+692,1/25/2022,692,692,98,682.03,4901.18,debit card,8783 Linden Point,delivered
+693,4/15/2022,693,693,63,424.26,8019.46,credit card,098 Garrison Street,processing
+694,3/16/2022,694,694,17,735.81,4676.12,PayPal,53 Mosinee Crossing,delivered
+695,5/27/2022,695,695,8,507.53,6178.15,debit card,54553 Holy Cross Lane,delivered
+696,10/23/2022,696,696,7,323.94,4487.87,credit card,89 Loomis Circle,shipped
+697,9/4/2022,697,697,41,456.9,1090.99,PayPal,698 Kedzie Alley,pending
+698,10/10/2022,698,698,39,994.53,7282.55,PayPal,3 Michigan Place,shipped
+699,4/17/2022,699,699,97,981.08,9195.81,PayPal,47753 Bluestem Avenue,pending
+700,7/10/2022,700,700,38,657.58,7302.28,cash,5 Porter Hill,shipped
+701,9/25/2022,701,701,69,641.46,8947.62,cash,66 Crescent Oaks Terrace,delivered
+702,1/7/2022,702,702,80,273.83,5909.37,PayPal,2 Donald Drive,delivered
+703,1/1/2022,703,703,73,564.25,8079.37,debit card,503 Glendale Park,processing
+704,12/5/2022,704,704,36,431.46,1760.32,debit card,03 Sunbrook Crossing,shipped
+705,10/7/2022,705,705,2,208.2,9593.78,debit card,8270 Maple Park,shipped
+706,3/26/2022,706,706,20,720.99,3728.56,cash,2 Maple Center,processing
+707,1/19/2022,707,707,92,598.35,4376.09,credit card,7239 Lakewood Center,delivered
+708,6/8/2022,708,708,93,906.86,5060.98,debit card,9 Grasskamp Trail,processing
+709,4/15/2022,709,709,43,763.08,4029.12,debit card,21538 Carey Avenue,pending
+710,11/22/2022,710,710,62,154.83,3639.02,cash,9778 Stoughton Street,processing
+711,10/27/2022,711,711,56,859.23,9830.1,cash,52 Novick Circle,delivered
+712,11/20/2022,712,712,17,73.07,6160.1,credit card,2 Jackson Way,delivered
+713,8/5/2022,713,713,5,840.82,9041.2,PayPal,16615 Ridge Oak Terrace,processing
+714,8/5/2022,714,714,8,485.41,3103.96,debit card,2589 Waxwing Terrace,processing
+715,12/1/2022,715,715,22,60.59,6445.53,credit card,856 Armistice Street,shipped
+716,8/1/2022,716,716,7,618.3,3649.37,cash,5 Stuart Park,shipped
+717,12/17/2022,717,717,66,663.85,466.32,credit card,924 Gina Point,pending
+718,9/18/2022,718,718,87,216.46,4875.18,cash,5 Little Fleur Way,processing
+719,10/21/2022,719,719,96,588.3,7024.68,debit card,5682 Algoma Circle,pending
+720,11/12/2022,720,720,21,224.63,4356.72,debit card,7 Riverside Circle,shipped
+721,4/6/2022,721,721,10,303.89,3223.74,credit card,45852 Clemons Way,processing
+722,5/1/2022,722,722,70,733.99,2268.82,PayPal,0562 Pleasure Hill,shipped
+723,9/29/2022,723,723,73,357.11,1299.15,cash,01530 Northwestern Court,shipped
+724,2/18/2022,724,724,35,273.04,6618.63,debit card,536 Canary Junction,pending
+725,3/30/2022,725,725,88,497.05,8069.51,credit card,400 Rigney Junction,pending
+726,9/13/2022,726,726,68,889.32,550.3,credit card,1271 Scofield Terrace,processing
+727,3/5/2022,727,727,18,741.96,7982.88,PayPal,1121 Bayside Road,pending
+728,11/26/2022,728,728,29,256.99,8675.29,debit card,07544 Gina Trail,processing
+729,5/8/2022,729,729,7,312.16,2749.55,cash,64 Glendale Parkway,pending
+730,2/22/2022,730,730,73,262.7,425.81,cash,30366 Surrey Drive,shipped
+731,9/4/2022,731,731,90,273.1,9713.35,cash,436 Pankratz Lane,shipped
+732,4/30/2022,732,732,62,235.61,2092.57,debit card,2563 5th Park,processing
+733,10/1/2022,733,733,33,90.4,979.15,debit card,733 Dawn Court,processing
+734,8/10/2022,734,734,80,273.57,7367.14,cash,4433 Oak Valley Alley,pending
+735,8/26/2022,735,735,80,258.4,4758.01,cash,974 Dovetail Trail,delivered
+736,9/27/2022,736,736,73,253.71,7149.74,cash,006 Glendale Street,processing
+737,8/31/2022,737,737,22,74.93,5636.0,cash,2694 Twin Pines Court,delivered
+738,10/1/2022,738,738,20,363.17,7915.57,debit card,950 Sycamore Road,processing
+739,7/25/2022,739,739,77,73.22,9021.62,cash,615 Loomis Place,processing
+740,4/29/2022,740,740,90,912.17,2876.24,PayPal,5 Meadow Vale Crossing,delivered
+741,3/26/2022,741,741,9,796.75,4251.72,credit card,6 Eliot Lane,shipped
+742,7/29/2022,742,742,43,15.01,8279.7,debit card,315 Veith Drive,pending
+743,6/13/2022,743,743,89,53.95,7420.34,credit card,23253 Colorado Street,pending
+744,1/24/2022,744,744,78,95.52,6637.85,credit card,7718 Roth Place,pending
+745,4/1/2022,745,745,23,474.2,8861.36,PayPal,39 Hanson Park,pending
+746,5/25/2022,746,746,59,906.28,8369.9,cash,99388 Boyd Road,processing
+747,6/17/2022,747,747,43,887.84,3226.14,cash,721 Fairview Way,processing
+748,5/22/2022,748,748,3,497.21,4220.46,credit card,34 Golf Course Parkway,delivered
+749,1/22/2022,749,749,12,672.92,3792.24,credit card,400 Thompson Center,delivered
+750,1/23/2022,750,750,57,848.03,7073.91,cash,468 Michigan Court,delivered
+751,8/7/2022,751,751,52,792.51,8974.57,cash,8161 Lighthouse Bay Avenue,pending
+752,9/28/2022,752,752,79,829.07,5086.17,debit card,44592 Longview Junction,processing
+753,12/10/2022,753,753,59,206.99,1357.32,debit card,46 2nd Alley,pending
+754,2/24/2022,754,754,56,308.4,2140.7,credit card,09705 Ronald Regan Street,pending
+755,8/11/2022,755,755,33,845.64,2174.07,PayPal,7 Lyons Place,processing
+756,3/26/2022,756,756,46,338.49,7234.32,debit card,02192 Hallows Point,shipped
+757,2/27/2022,757,757,76,356.72,3259.22,debit card,3933 Pankratz Trail,processing
+758,4/22/2022,758,758,78,31.51,2943.42,PayPal,0 Troy Parkway,shipped
+759,1/26/2022,759,759,79,546.98,3432.84,PayPal,459 Meadow Ridge Street,shipped
+760,5/19/2022,760,760,98,969.95,4361.1,PayPal,4183 Maywood Place,pending
+761,4/24/2022,761,761,65,616.11,820.68,PayPal,7 Oakridge Terrace,processing
+762,9/25/2022,762,762,30,829.46,1420.99,debit card,74310 Porter Avenue,delivered
+763,12/15/2022,763,763,62,552.8,1034.07,PayPal,9 Miller Circle,shipped
+764,11/2/2022,764,764,38,285.76,7067.23,credit card,53 Del Sol Alley,shipped
+765,6/24/2022,765,765,27,426.27,954.91,debit card,63 Mifflin Drive,processing
+766,2/27/2022,766,766,94,776.99,8707.94,PayPal,341 Hagan Avenue,shipped
+767,5/21/2022,767,767,53,556.65,4440.45,debit card,030 Parkside Junction,pending
+768,5/4/2022,768,768,84,710.87,4217.62,PayPal,50917 Mandrake Plaza,shipped
+769,5/12/2022,769,769,68,812.11,585.14,debit card,69 Schiller Alley,delivered
+770,1/29/2022,770,770,7,546.53,8718.78,cash,79 Graedel Road,pending
+771,7/14/2022,771,771,44,616.3,612.75,PayPal,1855 Marquette Court,shipped
+772,4/18/2022,772,772,73,738.96,5347.67,cash,953 Arkansas Terrace,shipped
+773,3/20/2022,773,773,28,488.68,9255.5,credit card,4073 2nd Trail,shipped
+774,9/30/2022,774,774,20,536.43,1742.94,cash,5 Knutson Parkway,shipped
+775,10/12/2022,775,775,54,748.9,2154.75,cash,585 Service Way,delivered
+776,7/14/2022,776,776,87,306.75,3476.21,credit card,882 Northridge Center,pending
+777,4/8/2022,777,777,78,224.49,6359.15,credit card,0 Logan Park,delivered
+778,1/11/2022,778,778,72,684.44,5687.14,cash,3464 Superior Avenue,shipped
+779,3/3/2022,779,779,85,404.65,7193.17,PayPal,44873 Muir Terrace,processing
+780,8/6/2022,780,780,15,926.07,1690.71,debit card,9097 Upham Crossing,processing
+781,8/29/2022,781,781,77,68.72,3520.92,cash,5 Welch Point,delivered
+782,5/16/2022,782,782,48,444.68,5341.68,cash,7204 Clyde Gallagher Alley,pending
+783,2/4/2022,783,783,10,853.6,8433.37,PayPal,2279 Ronald Regan Pass,processing
+784,10/22/2022,784,784,35,530.67,4796.46,PayPal,80 Morningstar Place,processing
+785,4/3/2022,785,785,43,347.45,2219.97,debit card,5560 Loeprich Parkway,pending
+786,10/24/2022,786,786,86,144.31,2312.12,credit card,616 Bay Lane,processing
+787,7/24/2022,787,787,67,676.75,1852.38,credit card,37 Stang Plaza,delivered
+788,10/25/2022,788,788,84,463.72,8507.35,debit card,7847 Coleman Lane,processing
+789,11/12/2022,789,789,38,265.9,6816.39,cash,3 Old Shore Alley,pending
+790,11/13/2022,790,790,12,966.64,2296.48,PayPal,64 Colorado Parkway,delivered
+791,8/6/2022,791,791,99,311.75,1822.99,credit card,2 Village Green Street,delivered
+792,11/2/2022,792,792,53,118.0,49.54,cash,31 Independence Court,pending
+793,7/5/2022,793,793,86,826.82,9842.75,PayPal,55452 Dayton Circle,processing
+794,8/25/2022,794,794,73,984.07,6480.08,debit card,3107 Oakridge Plaza,pending
+795,11/24/2022,795,795,12,693.7,7806.42,debit card,54684 Esch Point,shipped
+796,8/26/2022,796,796,14,695.34,9718.05,PayPal,03 Oak Valley Pass,processing
+797,11/8/2022,797,797,93,600.08,9930.12,debit card,9371 Drewry Avenue,delivered
+798,5/3/2022,798,798,27,799.02,2647.56,credit card,10707 Kenwood Terrace,pending
+799,4/24/2022,799,799,91,640.15,3708.27,PayPal,66554 Bellgrove Trail,processing
+800,6/14/2022,800,800,85,288.06,7301.1,cash,172 Chinook Road,shipped
+801,2/25/2022,801,801,26,448.39,7980.42,debit card,8951 Bay Hill,pending
+802,7/22/2022,802,802,2,850.19,9198.97,cash,8 Sycamore Pass,delivered
+803,12/23/2022,803,803,30,276.11,1107.61,debit card,483 Transport Court,processing
+804,3/29/2022,804,804,92,346.75,5477.61,PayPal,3746 Vidon Court,processing
+805,7/19/2022,805,805,20,526.24,9081.36,PayPal,0 Scoville Center,processing
+806,5/5/2022,806,806,11,896.76,453.1,debit card,994 Manufacturers Junction,delivered
+807,7/25/2022,807,807,30,745.16,5276.78,credit card,8 Clove Point,processing
+808,3/26/2022,808,808,95,898.41,2109.22,credit card,366 Pawling Hill,pending
+809,2/11/2022,809,809,46,0.37,5911.74,debit card,8319 Bonner Trail,shipped
+810,6/11/2022,810,810,9,14.56,7596.32,PayPal,6269 Thierer Point,processing
+811,12/24/2022,811,811,24,77.93,5703.37,cash,0 Harper Pass,processing
+812,10/29/2022,812,812,25,650.44,5169.36,cash,8153 Di Loreto Terrace,processing
+813,2/5/2022,813,813,12,291.9,467.66,cash,2 Hooker Terrace,delivered
+814,11/12/2022,814,814,10,15.52,1019.87,PayPal,41204 Kingsford Plaza,shipped
+815,8/22/2022,815,815,63,720.57,4614.27,debit card,14095 Cardinal Way,processing
+816,6/28/2022,816,816,95,661.11,1593.25,PayPal,78792 Michigan Street,shipped
+817,4/29/2022,817,817,66,964.03,2391.01,PayPal,15 Dottie Alley,shipped
+818,11/28/2022,818,818,99,554.5,5404.2,credit card,525 Larry Parkway,delivered
+819,3/7/2022,819,819,14,557.01,8811.64,PayPal,50109 Atwood Parkway,delivered
+820,10/24/2022,820,820,40,743.5,7162.92,PayPal,6 Vernon Drive,processing
+821,7/22/2022,821,821,43,299.03,7281.16,cash,1420 Heath Court,processing
+822,8/17/2022,822,822,84,525.16,8472.17,credit card,6231 Saint Paul Plaza,pending
+823,11/5/2022,823,823,56,479.48,8280.33,PayPal,79 Granby Center,processing
+824,1/18/2022,824,824,84,770.14,5908.35,PayPal,4 Stuart Way,pending
+825,8/20/2022,825,825,28,169.57,9819.51,debit card,3566 Esch Center,shipped
+826,8/16/2022,826,826,57,201.17,4902.46,cash,6239 Gulseth Terrace,shipped
+827,12/22/2022,827,827,60,175.78,1683.69,PayPal,608 Eagan Avenue,pending
+828,8/7/2022,828,828,6,416.35,3396.59,credit card,415 Emmet Pass,pending
+829,1/20/2022,829,829,94,687.72,7984.87,cash,5476 Walton Hill,processing
+830,7/28/2022,830,830,10,334.13,1514.05,credit card,2576 Red Cloud Center,shipped
+831,3/18/2022,831,831,54,413.2,2518.86,cash,0 Carberry Way,delivered
+832,7/11/2022,832,832,62,650.5,5100.52,cash,2228 Goodland Center,shipped
+833,4/2/2022,833,833,28,643.11,2249.22,credit card,62458 Briar Crest Point,processing
+834,3/27/2022,834,834,70,304.03,3543.22,credit card,5964 Packers Terrace,pending
+835,2/9/2022,835,835,38,933.49,2647.71,credit card,4955 3rd Plaza,delivered
+836,8/18/2022,836,836,96,101.45,9980.26,debit card,640 Jay Crossing,delivered
+837,6/5/2022,837,837,8,388.21,5722.2,PayPal,127 Harper Road,shipped
+838,1/5/2022,838,838,34,987.0,2214.62,debit card,19355 Cherokee Junction,pending
+839,4/21/2022,839,839,21,959.33,3885.78,credit card,65 Killdeer Plaza,delivered
+840,9/20/2022,840,840,91,859.13,7784.34,credit card,7439 Golf Crossing,pending
+841,10/24/2022,841,841,20,323.57,2976.34,PayPal,561 School Center,pending
+842,9/12/2022,842,842,91,363.56,625.14,cash,06959 Melody Way,processing
+843,12/20/2022,843,843,76,488.77,5936.38,debit card,32436 Golf Course Avenue,pending
+844,11/13/2022,844,844,11,629.83,9722.4,debit card,088 Farmco Circle,shipped
+845,8/6/2022,845,845,35,309.88,645.37,credit card,6 Mayfield Plaza,delivered
+846,6/21/2022,846,846,2,139.21,891.73,cash,60120 Jenifer Avenue,processing
+847,4/19/2022,847,847,69,701.55,3627.77,cash,9057 Ridge Oak Lane,pending
+848,4/4/2022,848,848,83,586.38,862.08,debit card,7299 Grim Parkway,shipped
+849,11/26/2022,849,849,56,945.82,5609.59,cash,47 Mayfield Avenue,shipped
+850,2/21/2022,850,850,80,670.7,2898.77,credit card,2 Shelley Pass,shipped
+851,12/17/2022,851,851,9,637.45,9050.77,PayPal,8 Spenser Crossing,shipped
+852,10/18/2022,852,852,87,800.24,3857.91,debit card,5450 Sutteridge Trail,shipped
+853,6/20/2022,853,853,94,359.6,2645.79,credit card,4780 Bowman Trail,processing
+854,12/17/2022,854,854,82,963.33,1466.09,debit card,7 Aberg Circle,shipped
+855,5/19/2022,855,855,46,657.76,7497.23,PayPal,17896 Eagan Plaza,processing
+856,5/27/2022,856,856,28,475.42,7871.09,credit card,32955 Gina Drive,pending
+857,8/22/2022,857,857,76,376.03,1140.24,cash,62998 Warrior Pass,processing
+858,2/13/2022,858,858,46,679.75,2276.17,cash,62582 Cardinal Trail,pending
+859,1/19/2022,859,859,63,776.52,3155.27,credit card,39775 Comanche Drive,shipped
+860,1/6/2022,860,860,45,415.03,7534.75,credit card,43 Artisan Alley,processing
+861,4/1/2022,861,861,57,420.83,802.8,debit card,4 Bay Junction,shipped
+862,6/9/2022,862,862,5,248.58,5868.87,PayPal,41533 David Plaza,delivered
+863,7/3/2022,863,863,8,249.24,2642.42,credit card,1 Sage Point,shipped
+864,4/16/2022,864,864,11,947.27,9915.16,cash,96 Ruskin Parkway,processing
+865,1/2/2022,865,865,22,841.15,2245.15,cash,7450 Gateway Point,delivered
+866,7/24/2022,866,866,47,77.17,4582.78,cash,4778 Mandrake Park,shipped
+867,9/10/2022,867,867,84,471.01,869.77,PayPal,40 Bartillon Park,processing
+868,5/10/2022,868,868,13,320.85,257.42,cash,21579 Northport Point,pending
+869,9/3/2022,869,869,27,779.43,5168.82,debit card,2 Jana Point,delivered
+870,5/28/2022,870,870,78,945.82,9879.95,cash,9 Derek Point,processing
+871,6/8/2022,871,871,15,826.7,572.44,credit card,763 Onsgard Alley,processing
+872,1/17/2022,872,872,37,122.7,8485.74,cash,296 Doe Crossing Avenue,shipped
+873,3/8/2022,873,873,59,345.34,6945.21,credit card,170 Artisan Center,pending
+874,1/3/2022,874,874,31,409.39,5819.53,cash,9264 Merchant Place,processing
+875,1/24/2022,875,875,50,323.55,218.47,credit card,43 Killdeer Plaza,processing
+876,12/26/2022,876,876,47,955.71,5038.94,PayPal,8088 Artisan Alley,pending
+877,3/17/2022,877,877,37,832.58,4567.65,cash,62918 Lunder Parkway,processing
+878,10/19/2022,878,878,63,795.15,5948.52,credit card,967 Reindahl Alley,pending
+879,1/4/2022,879,879,50,823.54,7677.9,PayPal,45 Center Parkway,shipped
+880,10/22/2022,880,880,23,80.13,4908.97,debit card,46408 Golf View Street,shipped
+881,2/1/2022,881,881,25,903.79,5247.4,credit card,203 Ludington Drive,pending
+882,10/21/2022,882,882,72,186.06,7602.46,debit card,62 Carpenter Terrace,pending
+883,1/23/2022,883,883,26,863.12,4979.23,debit card,5 Meadow Vale Court,shipped
+884,5/20/2022,884,884,16,612.77,7840.41,debit card,283 Stuart Court,processing
+885,11/6/2022,885,885,35,939.07,240.87,credit card,4897 Esch Circle,shipped
+886,9/9/2022,886,886,41,698.8,6678.97,credit card,05 Rockefeller Way,processing
+887,10/19/2022,887,887,64,386.15,6675.34,PayPal,9 Mccormick Hill,shipped
+888,11/10/2022,888,888,57,545.4,8091.55,PayPal,616 Schmedeman Lane,processing
+889,6/1/2022,889,889,27,866.22,2722.04,cash,89677 Bonner Alley,pending
+890,7/31/2022,890,890,31,171.58,5423.33,debit card,61774 Graceland Parkway,delivered
+891,4/19/2022,891,891,4,150.17,3037.65,PayPal,93193 Longview Trail,pending
+892,11/26/2022,892,892,80,955.8,9136.15,credit card,360 Orin Avenue,processing
+893,5/27/2022,893,893,91,623.03,6231.78,credit card,19899 Kenwood Circle,processing
+894,2/24/2022,894,894,64,526.86,6659.03,PayPal,33 Kennedy Pass,pending
+895,8/30/2022,895,895,69,273.3,3173.63,cash,189 Starling Trail,delivered
+896,11/23/2022,896,896,53,484.22,7732.68,credit card,08597 Melvin Junction,processing
+897,2/26/2022,897,897,63,942.84,5533.96,credit card,5508 Surrey Point,shipped
+898,2/3/2022,898,898,70,821.4,2916.01,credit card,547 Anderson Road,delivered
+899,5/30/2022,899,899,9,913.11,6100.88,credit card,71936 Fair Oaks Circle,shipped
+900,1/26/2022,900,900,16,110.64,9449.63,PayPal,19 Chinook Road,shipped
+901,10/21/2022,901,901,81,255.74,612.42,PayPal,1537 Blaine Park,shipped
+902,11/27/2022,902,902,12,888.37,4292.0,PayPal,336 Buell Street,shipped
+903,9/26/2022,903,903,97,698.65,336.86,cash,24441 Eastwood Drive,shipped
+904,3/23/2022,904,904,52,759.99,4234.59,debit card,33 Vernon Drive,pending
+905,8/19/2022,905,905,79,70.17,4322.23,cash,0 Vidon Junction,delivered
+906,4/4/2022,906,906,18,487.39,3893.14,debit card,950 Hauk Junction,delivered
+907,4/24/2022,907,907,96,882.99,4177.29,credit card,775 Kinsman Terrace,shipped
+908,1/11/2022,908,908,9,580.23,1077.55,credit card,29102 South Court,pending
+909,10/3/2022,909,909,25,223.83,3640.8,credit card,9002 Veith Lane,shipped
+910,12/17/2022,910,910,6,810.44,6180.77,PayPal,65 Delaware Court,processing
+911,10/31/2022,911,911,97,311.1,3540.31,PayPal,74885 Petterle Street,shipped
+912,6/8/2022,912,912,51,382.83,798.52,PayPal,9 Division Circle,processing
+913,10/21/2022,913,913,68,991.28,5762.62,PayPal,88172 Buell Hill,processing
+914,9/26/2022,914,914,18,152.31,5170.72,PayPal,37 Basil Center,shipped
+915,6/25/2022,915,915,99,636.87,4627.21,credit card,5559 Anzinger Hill,processing
+916,1/5/2022,916,916,46,300.67,4608.78,credit card,2 Sullivan Avenue,shipped
+917,5/25/2022,917,917,33,263.58,8861.39,PayPal,04969 Haas Point,shipped
+918,11/21/2022,918,918,60,490.16,7145.42,cash,29 Mariners Cove Court,shipped
+919,4/28/2022,919,919,67,82.43,4411.92,PayPal,1 Jackson Court,delivered
+920,9/29/2022,920,920,64,47.39,6412.5,PayPal,2800 Anniversary Court,pending
+921,3/16/2022,921,921,78,883.52,6492.38,cash,9837 Tony Plaza,shipped
+922,2/18/2022,922,922,66,199.63,3834.92,cash,2 Barby Road,pending
+923,8/28/2022,923,923,62,479.77,7526.16,credit card,61 Columbus Circle,delivered
+924,11/23/2022,924,924,65,839.66,9444.78,debit card,3 Union Parkway,shipped
+925,1/11/2022,925,925,38,957.29,5854.94,PayPal,77535 Birchwood Drive,shipped
+926,2/6/2022,926,926,7,153.38,8879.27,cash,96780 Lakeland Junction,shipped
+927,9/27/2022,927,927,24,4.42,7.22,credit card,524 Mitchell Pass,processing
+928,2/27/2022,928,928,42,762.65,9301.08,debit card,2671 Victoria Circle,shipped
+929,5/16/2022,929,929,95,368.52,7298.18,cash,7622 Dakota Road,processing
+930,3/4/2022,930,930,21,885.21,7670.6,credit card,8 Elgar Road,shipped
+931,5/29/2022,931,931,11,165.93,2434.42,debit card,65 Clemons Point,pending
+932,7/26/2022,932,932,66,859.82,2040.58,cash,841 Burning Wood Park,delivered
+933,2/16/2022,933,933,97,449.83,4013.76,credit card,9550 Swallow Center,delivered
+934,6/24/2022,934,934,26,780.92,292.44,PayPal,080 Redwing Trail,processing
+935,2/20/2022,935,935,71,999.57,1095.18,PayPal,52065 Daystar Junction,delivered
+936,3/10/2022,936,936,92,517.63,1983.63,cash,25 Calypso Alley,delivered
+937,10/15/2022,937,937,82,878.32,9228.49,debit card,9 Di Loreto Avenue,pending
+938,11/24/2022,938,938,66,888.62,3040.17,credit card,4 Anthes Place,processing
+939,6/12/2022,939,939,39,139.13,6857.19,cash,302 Sheridan Road,shipped
+940,12/9/2022,940,940,66,664.08,9824.69,PayPal,0459 Independence Pass,pending
+941,7/5/2022,941,941,98,867.53,6831.88,PayPal,8 Stang Circle,processing
+942,1/29/2022,942,942,51,450.59,5411.55,debit card,78 Ronald Regan Center,processing
+943,8/10/2022,943,943,34,362.68,2038.78,PayPal,0200 Hudson Trail,delivered
+944,12/29/2022,944,944,65,953.25,4221.04,debit card,84 Orin Drive,pending
+945,4/24/2022,945,945,55,556.95,2426.82,PayPal,853 Merchant Terrace,processing
+946,1/28/2022,946,946,14,155.12,4517.28,debit card,24759 Independence Circle,processing
+947,12/28/2022,947,947,95,228.1,3377.47,PayPal,28786 Bayside Alley,delivered
+948,2/26/2022,948,948,75,337.91,953.62,cash,240 Haas Park,shipped
+949,1/16/2022,949,949,51,271.92,5309.85,PayPal,35305 Debs Drive,shipped
+950,6/30/2022,950,950,51,620.6,2002.31,PayPal,06359 Onsgard Junction,shipped
+951,6/30/2022,951,951,54,20.52,536.36,debit card,8 Commercial Place,pending
+952,6/4/2022,952,952,70,442.59,2891.61,PayPal,07 Ilene Lane,delivered
+953,8/9/2022,953,953,57,20.87,8679.47,credit card,105 Eagle Crest Road,pending
+954,9/28/2022,954,954,74,948.87,1236.46,credit card,152 Rockefeller Road,delivered
+955,5/20/2022,955,955,76,889.26,9763.36,credit card,6247 Tony Circle,delivered
+956,8/10/2022,956,956,77,792.8,9127.92,credit card,81 Dexter Junction,processing
+957,1/2/2022,957,957,25,955.38,805.67,debit card,9 Dennis Lane,delivered
+958,8/31/2022,958,958,99,215.15,6441.53,debit card,872 Kim Pass,processing
+959,2/10/2022,959,959,90,833.95,2567.85,PayPal,1123 Coleman Point,delivered
+960,6/2/2022,960,960,62,371.16,6428.97,PayPal,54807 Columbus Road,pending
+961,9/20/2022,961,961,23,554.35,1060.44,credit card,3129 Marquette Circle,processing
+962,9/22/2022,962,962,43,178.8,850.42,debit card,7 Bowman Court,processing
+963,12/25/2022,963,963,25,528.89,6760.71,PayPal,67792 Morningstar Crossing,shipped
+964,1/31/2022,964,964,9,365.48,2935.61,credit card,90 Prentice Way,delivered
+965,10/9/2022,965,965,45,554.11,6709.79,cash,0 Cardinal Hill,delivered
+966,11/5/2022,966,966,98,333.06,5629.43,cash,741 Comanche Alley,processing
+967,11/8/2022,967,967,39,291.76,7286.59,credit card,4 Elmside Road,delivered
+968,8/28/2022,968,968,91,206.38,2134.16,cash,52 Manufacturers Trail,shipped
+969,6/3/2022,969,969,21,113.21,982.79,cash,28918 Vermont Drive,processing
+970,5/24/2022,970,970,32,948.63,9253.6,credit card,54668 Cardinal Street,pending
+971,1/9/2022,971,971,55,429.66,9569.18,debit card,4653 Lotheville Hill,processing
+972,7/25/2022,972,972,6,52.9,3586.23,credit card,57267 Rowland Way,processing
+973,3/5/2022,973,973,80,473.78,6367.93,cash,6471 Kedzie Place,processing
+974,7/29/2022,974,974,78,996.68,4366.1,debit card,0364 Thackeray Hill,shipped
+975,2/14/2022,975,975,47,850.9,8933.34,credit card,6 Westerfield Hill,pending
+976,9/10/2022,976,976,41,457.82,4792.02,credit card,77228 Nelson Terrace,delivered
+977,4/5/2022,977,977,70,272.06,342.16,cash,952 Brown Avenue,delivered
+978,6/1/2022,978,978,4,134.82,4030.31,PayPal,2818 South Terrace,shipped
+979,1/18/2022,979,979,69,974.89,8772.95,debit card,984 Fordem Hill,processing
+980,10/18/2022,980,980,76,970.33,5797.28,credit card,0 Nova Circle,delivered
+981,8/21/2022,981,981,26,571.21,7965.79,credit card,0 Huxley Drive,delivered
+982,2/24/2022,982,982,84,150.85,9632.01,credit card,3 Gateway Junction,processing
+983,1/4/2022,983,983,31,844.06,4958.64,credit card,73 Hallows Avenue,pending
+984,12/10/2022,984,984,93,428.49,754.09,credit card,326 Westend Alley,delivered
+985,3/6/2022,985,985,84,19.74,5987.92,credit card,2766 7th Circle,pending
+986,1/15/2022,986,986,55,560.39,5517.7,cash,7679 Walton Road,delivered
+987,10/9/2022,987,987,38,496.26,1140.72,debit card,1 Sundown Center,processing
+988,6/23/2022,988,988,88,811.22,3471.73,cash,90 Pond Alley,pending
+989,1/24/2022,989,989,97,150.1,5850.08,PayPal,24 Carioca Parkway,pending
+990,12/15/2022,990,990,29,443.62,5615.0,debit card,72835 Roth Hill,processing
+991,11/24/2022,991,991,80,376.91,818.98,debit card,978 Dryden Parkway,delivered
+992,10/9/2022,992,992,73,175.04,524.48,cash,32786 Karstens Street,shipped
+993,4/14/2022,993,993,21,479.49,9462.82,PayPal,9507 Starling Street,pending
+994,4/6/2022,994,994,14,618.85,2895.81,credit card,37414 Morrow Crossing,pending
+995,12/23/2022,995,995,10,925.53,8844.53,cash,1 Arkansas Terrace,shipped
+996,5/11/2022,996,996,8,856.97,9021.31,PayPal,587 Dorton Alley,pending
+997,4/10/2022,997,997,61,895.31,3951.66,debit card,44 Blue Bill Park Terrace,delivered
+998,3/3/2022,998,998,90,466.15,9080.97,PayPal,60049 Lakewood Gardens Circle,shipped
+999,4/12/2022,999,999,65,934.69,3566.97,cash,03 Annamark Place,pending
+1000,1/3/2022,1000,1000,53,826.24,2007.95,credit card,94 Sundown Center,pending
